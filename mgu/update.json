@@ -1,9 +1,9 @@
 {
-  "version": "0.9.64",
-  "versionCode": 74,
-  "url": "https://aka.doubaocdn.com/s/T0p4VTtqT6",
-  "mirror": "https://aka.doubaocdn.com/s/nz402YEiiM",
-  "sha256": "98accf4d9abd2b636bd90f2a093d5901148fb60d6f45bf6940ea37a0dd201947",
-  "notes": "v0.9.64 CAFD 目标可选：MGU 0x63 / BDC 0x40。BDC 备份、逐块预览、对照表导出全可用（纯 22 只读）；BDC 写入会在 27 01 取到种子后停手——M7F1 只适用 HU_MGU，发错密钥可能锁安全访问，所以不猜。",
-  "size": 20749812
+  "version": "0.9.65",
+  "versionCode": 75,
+  "url": "https://aka.doubaocdn.com/s/PLACEHOLDER",
+  "mirror": "https://aka.doubaocdn.com/s/PLACEHOLDER2",
+  "sha256": "2d1ed4333fcc5d2479a8239c0e9cd2d7ac6cc4556729d1695df346c461bb8955",
+  "notes": "v0.9.65 服务功能页：打开钥匙（KL15，31 01 10 01 0A → BDC 0x40）、删运输模式（31 01 0F 0C → 全车 0xDF）、重启主机（11 01 → MGU 0x63），报文照抄电脑版控制台实车日志。写 CAFD 前自动先开钥匙，27 01 失败时补删运输模式再重试。修复投屏安装：手机端导入过 cluster_render_client.js 后会因 cp 同文件失败导致整包被拒。",
+  "size": 20757488
 }
