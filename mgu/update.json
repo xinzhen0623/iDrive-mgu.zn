@@ -1,9 +1,9 @@
 {
-  "version": "0.9.69",
-  "versionCode": 79,
-  "url": "https://aka.doubaocdn.com/s/u7hPmAXrbf",
-  "mirror": "https://aka.doubaocdn.com/s/Fqbs2vprpl",
-  "sha256": "ff2f6f9e7c7d0586dcb3e952b57dd500c26226039022993346730b141cf77c7f",
-  "notes": "v0.9.69 新增「小程序」页（照车机已安装应用排的深色版面），第一个接通的样板是空气悬架：实时页四轮高度 mm + 当前等级 + VDP 车速 2.5 秒自动刷新；等级页低/标准/高 三个大按钮（2E DC11 后每秒读 D8EC，最多等 12 秒）；车轴页前后轴各一组放气/充气 1-30 秒可调（2E DB77，到时 VDP 自停 + App 补 OFF 兜底）；报文页收发原始 hex 可导出。报文与时序照抄 idrive7-apps-cn/apps/ride_height/control.js。安全：硬校验 VDP 车速 ≤0.5 与 DC06 传感器健康，挡位读不到需人工确认 P 挡。入口：维护页按钮或 ⋮ 菜单。",
-  "size": 20820126
+  "version": "0.9.71",
+  "versionCode": 81,
+  "url": "https://aka.doubaocdn.com/s/QrIxaAdU66",
+  "mirror": "https://aka.doubaocdn.com/s/dVHhuSaRxL",
+  "sha256": "d437cf17ed315a0e1ea4df01802d0df8ea42da508401c0bb9dc66441378a0d99",
+  "notes": "v0.9.71 纯界面改版：全 App 统一设计令牌（页面/卡片/描边/正文/强调色全部从 colors.xml 取，布局不再写死色值；间距只留 4/8/12/16/20/24）；按钮分主次（浅底细描边为默认、主操作实心蓝、写 CAFD/卸载/清码用浅红），不再满屏蓝实心；顶部分页 48dp + 2.5dp 短指示条，状态栏跟白顶栏走去掉蓝带；卡片 12dp 圆角 + 1dp 细线 + 16dp 内边距；输入框统一 44dp 聚焦变蓝；小程序页去掉 emoji 换六个矢量图标，未接入格子灰化；空气悬架页改仪表盘排法（等宽数字、1dp 分隔、分段控件、按钮按语义分色）。功能与 0.9.69 一致。",
+  "size": 20840674
 }
