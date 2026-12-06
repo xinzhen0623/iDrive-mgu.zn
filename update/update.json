@@ -1,9 +1,9 @@
 {
-  "version": "0.9.69",
-  "versionCode": 79,
-  "url": "https://aka.doubaocdn.com/s/u7hPmAXrbf",
-  "mirror": "https://aka.doubaocdn.com/s/Fqbs2vprpl",
-  "sha256": "ff2f6f9e7c7d0586dcb3e952b57dd500c26226039022993346730b141cf77c7f",
-  "notes": "v0.9.69 新增小程序页 + 空气悬架样板：按钮点控、四轮高度实时刷新、等级/充放气报文照抄 ride_height/control.js。",
-  "size": 20820126
+  "version": "0.9.71",
+  "versionCode": 81,
+  "url": "https://aka.doubaocdn.com/s/QrIxaAdU66",
+  "mirror": "https://aka.doubaocdn.com/s/dVHhuSaRxL",
+  "sha256": "d437cf17ed315a0e1ea4df01802d0df8ea42da508401c0bb9dc66441378a0d99",
+  "notes": "v0.9.71 全 App 界面统一改版：设计令牌、按钮分主次、顶部分页与状态栏重做、小程序去 emoji 换矢量图标、空气悬架页仪表盘化。功能不变。",
+  "size": 20840674
 }
