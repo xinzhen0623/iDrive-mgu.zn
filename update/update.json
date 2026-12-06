@@ -1,9 +1,9 @@
 {
-  "version": "0.9.65",
-  "versionCode": 75,
-  "url": "https://aka.doubaocdn.com/s/GtvzQNjVOm",
-  "mirror": "https://aka.doubaocdn.com/s/C4IT7zQajP",
-  "sha256": "2d1ed4333fcc5d2479a8239c0e9cd2d7ac6cc4556729d1695df346c461bb8955",
-  "notes": "v0.9.65 服务功能页：打开钥匙 31 01 10 01 0A → BDC 0x40；删运输模式 31 01 0F 0C → 全车 0xDF；重启主机 11 01 → MGU 0x63。写 CAFD 前自动开钥匙，27 01 失败补删运输模式重试。修复投屏安装 cp 同文件失败。",
-  "size": 20757488
+  "version": "0.9.66",
+  "versionCode": 76,
+  "url": "https://aka.doubaocdn.com/s/Li7ED9EVbv",
+  "mirror": "https://aka.doubaocdn.com/s/pKdMqIdMAu",
+  "sha256": "9b0aa5eb03db70056aeb6d8ea2c1808a6e4a3ad296a8c8d3524f462fb9c10991",
+  "notes": "v0.9.66 CAFD 按 mgukit 9.2 实车流程重做：编码块 0x3000..0x3016 连续 23 块（旧版从 0x3003 起算，少 3 块）；写回升序 + 3016 签名块最后；NRC 0x22 等 3 秒重试；回读无应答不再判死。",
+  "size": 20758808
 }
