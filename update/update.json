@@ -1,9 +1,9 @@
 {
-  "version": "0.9.66",
-  "versionCode": 76,
-  "url": "https://aka.doubaocdn.com/s/Li7ED9EVbv",
-  "mirror": "https://aka.doubaocdn.com/s/pKdMqIdMAu",
-  "sha256": "9b0aa5eb03db70056aeb6d8ea2c1808a6e4a3ad296a8c8d3524f462fb9c10991",
-  "notes": "v0.9.66 CAFD 按 mgukit 9.2 实车流程重做：编码块 0x3000..0x3016 连续 23 块（旧版从 0x3003 起算，少 3 块）；写回升序 + 3016 签名块最后；NRC 0x22 等 3 秒重试；回读无应答不再判死。",
-  "size": 20758808
+  "version": "0.9.67",
+  "versionCode": 77,
+  "url": "https://aka.doubaocdn.com/s/u9XhoJOU7W",
+  "mirror": "https://aka.doubaocdn.com/s/VQZUJNbsOI",
+  "sha256": "440fa8fdf5013fbacb2b25aeaad4def4e27cd9fb1e1738503264c50807063b1e",
+  "notes": "v0.9.67 备份列表一份一行（时间 · 块数 · CAFD · 版本），点开再查看/另存/删除；新增删除单份与清空全部。",
+  "size": 20764235
 }
