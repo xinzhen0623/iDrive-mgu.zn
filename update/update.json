@@ -1,9 +1,9 @@
 {
-  "version": "0.9.67",
-  "versionCode": 77,
-  "url": "https://aka.doubaocdn.com/s/u9XhoJOU7W",
-  "mirror": "https://aka.doubaocdn.com/s/VQZUJNbsOI",
-  "sha256": "440fa8fdf5013fbacb2b25aeaad4def4e27cd9fb1e1738503264c50807063b1e",
-  "notes": "v0.9.67 备份列表一份一行（时间 · 块数 · CAFD · 版本），点开再查看/另存/删除；新增删除单份与清空全部。",
-  "size": 20764235
+  "version": "0.9.68",
+  "versionCode": 78,
+  "url": "https://aka.doubaocdn.com/s/vKtb5JPblp",
+  "mirror": "https://aka.doubaocdn.com/s/wlhVOQV3lo",
+  "sha256": "f9681b4e746101dfa0387247c4f1f00bd98f37c7c39ee70491a1f611af593875",
+  "notes": "v0.9.68 新增 UDS 控制台：手动发送、ECU 目标选择、8 组 49 条预设（取自 MGU小程序UDS命令手册）、应答 hex+ASCII+NRC/DID 解析、循环发送与日志导出。",
+  "size": 20791812
 }
