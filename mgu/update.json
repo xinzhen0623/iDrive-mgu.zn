@@ -1,9 +1,9 @@
 {
-  "version": "0.9.71",
-  "versionCode": 81,
-  "url": "https://aka.doubaocdn.com/s/QrIxaAdU66",
-  "mirror": "https://aka.doubaocdn.com/s/dVHhuSaRxL",
-  "sha256": "d437cf17ed315a0e1ea4df01802d0df8ea42da508401c0bb9dc66441378a0d99",
-  "notes": "v0.9.71 纯界面改版：全 App 统一设计令牌（页面/卡片/描边/正文/强调色全部从 colors.xml 取，布局不再写死色值；间距只留 4/8/12/16/20/24）；按钮分主次（浅底细描边为默认、主操作实心蓝、写 CAFD/卸载/清码用浅红），不再满屏蓝实心；顶部分页 48dp + 2.5dp 短指示条，状态栏跟白顶栏走去掉蓝带；卡片 12dp 圆角 + 1dp 细线 + 16dp 内边距；输入框统一 44dp 聚焦变蓝；小程序页去掉 emoji 换六个矢量图标，未接入格子灰化；空气悬架页改仪表盘排法（等宽数字、1dp 分隔、分段控件、按钮按语义分色）。功能与 0.9.69 一致。",
-  "size": 20840674
+  "version": "0.9.72",
+  "versionCode": 82,
+  "url": "https://aka.doubaocdn.com/s/cscVxZyDFJ",
+  "mirror": "https://aka.doubaocdn.com/s/9MqQmPkTHA",
+  "sha256": "615ad1d48a2e061ac98a24725bb674e10260b95c1e5976325818f7a3352b9bc7",
+  "notes": "v0.9.72 修「读不到更新」：软件更新卡之前是 visibility=gone，现在放回应用页（当前版本 + 清单地址 + 检查/下载按钮）；⋮ 菜单新增「更新清单地址」可自定任意 update.json 直链；镜像链删掉两条死链（raw.gitmirror DNS 不通、statically 503），保留 raw → ghfast.top → jsDelivr，请求加 Cache-Control no-cache；每条地址成败写进日志。功能同 0.9.71。",
+  "size": 21327782
 }
