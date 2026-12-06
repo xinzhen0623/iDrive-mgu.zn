@@ -1,9 +1,9 @@
 {
-  "version": "0.9.68",
-  "versionCode": 78,
-  "url": "https://aka.doubaocdn.com/s/vKtb5JPblp",
-  "mirror": "https://aka.doubaocdn.com/s/wlhVOQV3lo",
-  "sha256": "f9681b4e746101dfa0387247c4f1f00bd98f37c7c39ee70491a1f611af593875",
-  "notes": "v0.9.68 新增 UDS 控制台：手动发送、ECU 目标选择、8 组 49 条预设（取自 MGU小程序UDS命令手册）、应答 hex+ASCII+NRC/DID 解析、循环发送与日志导出。",
-  "size": 20791812
+  "version": "0.9.69",
+  "versionCode": 79,
+  "url": "https://aka.doubaocdn.com/s/u7hPmAXrbf",
+  "mirror": "https://aka.doubaocdn.com/s/Fqbs2vprpl",
+  "sha256": "ff2f6f9e7c7d0586dcb3e952b57dd500c26226039022993346730b141cf77c7f",
+  "notes": "v0.9.69 新增小程序页 + 空气悬架样板：按钮点控、四轮高度实时刷新、等级/充放气报文照抄 ride_height/control.js。",
+  "size": 20820126
 }
