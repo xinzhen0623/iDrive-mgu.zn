@@ -1,9 +1,9 @@
 {
-  "version": "0.9.67",
-  "versionCode": 77,
-  "url": "https://aka.doubaocdn.com/s/u9XhoJOU7W",
-  "mirror": "https://aka.doubaocdn.com/s/VQZUJNbsOI",
-  "sha256": "440fa8fdf5013fbacb2b25aeaad4def4e27cd9fb1e1738503264c50807063b1e",
-  "notes": "v0.9.67 备份列表改版：一份备份只占一行（时间 · 块数 · CAFD · 版本），不再把 backup.json / coding_*.json 一条条摊开；点一行再选打开内容 / 另存 / 删除；新增删除单份与「清空全部」（只删手机副本，二次确认，不碰车机）。",
-  "size": 20764235
+  "version": "0.9.68",
+  "versionCode": 78,
+  "url": "https://aka.doubaocdn.com/s/vKtb5JPblp",
+  "mirror": "https://aka.doubaocdn.com/s/wlhVOQV3lo",
+  "sha256": "f9681b4e746101dfa0387247c4f1f00bd98f37c7c39ee70491a1f611af593875",
+  "notes": "v0.9.68 新增独立的 UDS 控制台：手动发任意 UDS 命令、按 ECU 选目标（手册 38 个地址 + 0xDF 广播）、内置 8 组共 49 条预设命令（全部取自 MGU小程序UDS命令手册 / idrive7-apps-cn 源码，非按标准编造）、应答给十六进制 + ASCII + NRC 与服务名解析、已知 DID 专项解析（VIN/SVK/F150/CBS/四轮高度/高度等级/VDP 车速/变速箱温度/DTC 列表）、支持循环发送与导出日志。入口：维护页「服务功能」卡按钮，或右上 ⋮ 菜单。",
+  "size": 20791812
 }
