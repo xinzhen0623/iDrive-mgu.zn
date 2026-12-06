@@ -1,9 +1,9 @@
 {
-  "version": "0.9.66",
-  "versionCode": 76,
-  "url": "https://aka.doubaocdn.com/s/Li7ED9EVbv",
-  "mirror": "https://aka.doubaocdn.com/s/pKdMqIdMAu",
-  "sha256": "9b0aa5eb03db70056aeb6d8ea2c1808a6e4a3ad296a8c8d3524f462fb9c10991",
-  "notes": "v0.9.66 CAFD 按 mgukit 9.2 实车流程重做：编码块是 0x3000..0x3016 连续 23 块（旧版只从 0x3003 起算，永远少 3 块）。备份端逐块补读 23 块；写回按 DID 升序、签名块 3016 最后写；首块回 NRC 0x22 时等 3 秒重进扩展会话再写一次；回读无应答不再整批判死，改为复位后统一核对。",
-  "size": 20758808
+  "version": "0.9.67",
+  "versionCode": 77,
+  "url": "https://aka.doubaocdn.com/s/u9XhoJOU7W",
+  "mirror": "https://aka.doubaocdn.com/s/VQZUJNbsOI",
+  "sha256": "440fa8fdf5013fbacb2b25aeaad4def4e27cd9fb1e1738503264c50807063b1e",
+  "notes": "v0.9.67 备份列表改版：一份备份只占一行（时间 · 块数 · CAFD · 版本），不再把 backup.json / coding_*.json 一条条摊开；点一行再选打开内容 / 另存 / 删除；新增删除单份与「清空全部」（只删手机副本，二次确认，不碰车机）。",
+  "size": 20764235
 }
