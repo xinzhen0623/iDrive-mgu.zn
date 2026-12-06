@@ -1,9 +1,9 @@
 {
-  "version": "0.9.71",
-  "versionCode": 81,
-  "url": "https://aka.doubaocdn.com/s/QrIxaAdU66",
-  "mirror": "https://aka.doubaocdn.com/s/dVHhuSaRxL",
-  "sha256": "d437cf17ed315a0e1ea4df01802d0df8ea42da508401c0bb9dc66441378a0d99",
-  "notes": "v0.9.71 全 App 界面统一改版：设计令牌、按钮分主次、顶部分页与状态栏重做、小程序去 emoji 换矢量图标、空气悬架页仪表盘化。功能不变。",
-  "size": 20840674
+  "version": "0.9.72",
+  "versionCode": 82,
+  "url": "https://aka.doubaocdn.com/s/cscVxZyDFJ",
+  "mirror": "https://aka.doubaocdn.com/s/9MqQmPkTHA",
+  "sha256": "615ad1d48a2e061ac98a24725bb674e10260b95c1e5976325818f7a3352b9bc7",
+  "notes": "v0.9.72 修复更新入口与清单读取：更新卡回到应用页，⋮ 可自定清单地址。",
+  "size": 21327782
 }
