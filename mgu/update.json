@@ -1,9 +1,9 @@
 {
-  "version": "0.9.68",
-  "versionCode": 78,
-  "url": "https://aka.doubaocdn.com/s/vKtb5JPblp",
-  "mirror": "https://aka.doubaocdn.com/s/wlhVOQV3lo",
-  "sha256": "f9681b4e746101dfa0387247c4f1f00bd98f37c7c39ee70491a1f611af593875",
-  "notes": "v0.9.68 新增独立的 UDS 控制台：手动发任意 UDS 命令、按 ECU 选目标（手册 38 个地址 + 0xDF 广播）、内置 8 组共 49 条预设命令（全部取自 MGU小程序UDS命令手册 / idrive7-apps-cn 源码，非按标准编造）、应答给十六进制 + ASCII + NRC 与服务名解析、已知 DID 专项解析（VIN/SVK/F150/CBS/四轮高度/高度等级/VDP 车速/变速箱温度/DTC 列表）、支持循环发送与导出日志。入口：维护页「服务功能」卡按钮，或右上 ⋮ 菜单。",
-  "size": 20791812
+  "version": "0.9.69",
+  "versionCode": 79,
+  "url": "https://aka.doubaocdn.com/s/u7hPmAXrbf",
+  "mirror": "https://aka.doubaocdn.com/s/Fqbs2vprpl",
+  "sha256": "ff2f6f9e7c7d0586dcb3e952b57dd500c26226039022993346730b141cf77c7f",
+  "notes": "v0.9.69 新增「小程序」页（照车机已安装应用排的深色版面），第一个接通的样板是空气悬架：实时页四轮高度 mm + 当前等级 + VDP 车速 2.5 秒自动刷新；等级页低/标准/高 三个大按钮（2E DC11 后每秒读 D8EC，最多等 12 秒）；车轴页前后轴各一组放气/充气 1-30 秒可调（2E DB77，到时 VDP 自停 + App 补 OFF 兜底）；报文页收发原始 hex 可导出。报文与时序照抄 idrive7-apps-cn/apps/ride_height/control.js。安全：硬校验 VDP 车速 ≤0.5 与 DC06 传感器健康，挡位读不到需人工确认 P 挡。入口：维护页按钮或 ⋮ 菜单。",
+  "size": 20820126
 }
