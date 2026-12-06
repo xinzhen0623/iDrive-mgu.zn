@@ -1,9 +1,9 @@
 {
-  "version": "0.9.72",
-  "versionCode": 82,
-  "url": "https://aka.doubaocdn.com/s/cscVxZyDFJ",
-  "mirror": "https://aka.doubaocdn.com/s/9MqQmPkTHA",
-  "sha256": "615ad1d48a2e061ac98a24725bb674e10260b95c1e5976325818f7a3352b9bc7",
-  "notes": "v0.9.72 修「读不到更新」：软件更新卡之前是 visibility=gone，现在放回应用页（当前版本 + 清单地址 + 检查/下载按钮）；⋮ 菜单新增「更新清单地址」可自定任意 update.json 直链；镜像链删掉两条死链（raw.gitmirror DNS 不通、statically 503），保留 raw → ghfast.top → jsDelivr，请求加 Cache-Control no-cache；每条地址成败写进日志。功能同 0.9.71。",
-  "size": 21327782
+  "version": "0.9.73",
+  "versionCode": 83,
+  "url": "https://aka.doubaocdn.com/s/3eJWGGgDOU",
+  "mirror": "https://aka.doubaocdn.com/s/87kda7Mk7d",
+  "sha256": "1280ce4ad5e67323fe08b1477f37ff942f71d5595abe34cc9bd721b3fdeae4ec",
+  "notes": "v0.9.73：小程序中心接入「故障检测」，点格子进完整故障码扫描页（广播→点名全车→认型号→探活→会话重试），进页自动开扫；拓扑、逐条 DTC、当前/历史状态、单清/全清、报告导出都在。已接入 2/6（空气悬架、故障检测）。",
+  "size": 20842393
 }
