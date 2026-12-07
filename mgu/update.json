@@ -1,9 +1,9 @@
 {
-  "version": "0.9.78",
-  "versionCode": 88,
-  "url": "https://aka.doubaocdn.com/s/zjMskYC4KV",
-  "mirror": "https://aka.doubaocdn.com/s/zjMskYC4KV",
-  "sha256": "1d4ed4cf091e95ba8ac2c9003380987330cb4c8d36e21fe83a00489d94f9c526",
-  "notes": "v0.9.78：新增「快捷服务」小程序页。① 实车抓取例程 7 组：BDC 氛围灯寻址、HU 组件初始化、48V 碰撞复位、BDC FlexRay 重置、火花塞复位、动态传感器试运行，另两条截图遗留帧只展示不执行；② CBS 保养项复位（KOMBI 0x60，计数器 id 可选，先查可复位项再复位回读）；③ 11 条公开资料参考帧（电瓶注册、变速箱学习值、方向角匹配、雨量初始化、统计量复位等），帧未钉死不提供执行；④ 写侧两步确认，NRC 翻中文，每步入请求流水。全部帧未在本车验证。",
-  "size": 23767708
+  "version": "0.9.79",
+  "versionCode": 89,
+  "url": "https://aka.doubaocdn.com/s/VMg0Yclnp3",
+  "mirror": "https://aka.doubaocdn.com/s/VMg0Yclnp3",
+  "sha256": "e987d397f410779082477675d1147065af706679253b9998139bf03f47d7de55",
+  "notes": "v0.9.79：主界面导航重构。① 连接页车机地址卡内显示车架号，标题行右侧状态标识（自动连接 / 已连接 / 待配置）；② 连接、断开、导出 SSH 私钥并入登录凭据卡；③ 刷写页镜像刷写与 SSH 通道合并为一张卡；④ CarPlay 刷写、应用商店(mgu-store) 移入应用页；⑤ 应用页去掉软件更新重复卡片；⑥ 检查更新、下载并安装、清单地址统一收进「关于 / 版本」。功能报文与行为未改，界面未在实机逐项复核。",
+  "size": 23227212
 }
