@@ -1,9 +1,9 @@
 {
-  "version": "0.9.74",
-  "versionCode": 84,
-  "url": "https://aka.doubaocdn.com/s/p7NJqbEmLA",
-  "mirror": "https://aka.doubaocdn.com/s/CCBofpaHnT",
-  "sha256": "105467a19d8a0124ea0e5c7d55fd4301be318f547a7e95a4b76917fb2eea7af2",
-  "notes": "v0.9.74：故障检测照车机 dtc_scanner 重做（19 02 广播+22 F1 50 认型号+14 FF FF FF 广播/逐单元/扩展会话重试，清完即重扫，清全部需 5 秒内按两次）；小程序六格全接入：空气悬架、故障检测、暖机助手（OBD 01 05/5C/0C/0D）、EDrive 12V（F442 候选+56F0/59AA/5854/5852/40A9）、保养信息 CBS（22 1001 读 KOMBI/DME/DSC，只读）、G 值（手机 IMU，页内标注）。依赖整车 CAN 信号的项（变速箱油温、整车纵向加速度、Check Control）不做不编。",
-  "size": 21417763
+  "version": "0.9.75",
+  "versionCode": 85,
+  "url": "https://aka.doubaocdn.com/s/8wkakCENOu",
+  "mirror": "https://aka.doubaocdn.com/s/VEKToMoVqf",
+  "sha256": "cf9c42ec5fcbfe180c39f50da7aa5048581a07e2a458b1c5004f481520660b69",
+  "notes": "v0.9.75：新增变速箱配置 ZF 8HP（EGS 0x18 只读：22 F150 认 SGBD；6000/6005/601D 油温与芯片温；6009/6008/DA34 转速；600C/DA2E 挡位、DA22 变矩器；19 02 0C 故障，不做适配复位）；新增 xDrive 工作室（LMV 0x19 22 DB32 前分动箱扭矩 s16×0.25 Nm，其余动态量为车机信号，页内标注不可用）。后排舒适走车机座椅/空调/RSE 服务、车辆网络读 MGU 本机 observer 文件，手机链路到不了，未做成死格；自适应/换挡图谱/直方图本版未铺开。",
+  "size": 20910743
 }
