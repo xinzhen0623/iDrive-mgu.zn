@@ -1,9 +1,9 @@
 {
-  "version": "0.9.80",
-  "versionCode": 90,
-  "url": "https://aka.doubaocdn.com/s/IOVVxcpMmm",
-  "mirror": "https://aka.doubaocdn.com/s/IOVVxcpMmm",
-  "sha256": "041d1c91b216a5735e4cb37f3c1cf8e608e3499c222ab6d42e60b098cd6d984c",
-  "notes": "v0.9.80：① 快捷服务修复忙锁卡死（状态加可见性、结束复位按钮），两步确认改为真正二次点击；公开参考中目标单元明确的 9 条放开执行，2 条目标单元不明仍只列参考。② 连接页去掉自动探测主机卡；登录凭据移到最下面；点连接可打断上一条会话并关闭旧 SSH；id -u 与 VIN 读取超时收紧，连接更快。③ 刷写页去掉车架号手填框（连接后自动读取），排版收紧。④ 维护页故障码诊断置顶。报文行为未改，界面待实机复核。",
-  "size": 23227316
+  "version": "0.9.81",
+  "versionCode": 91,
+  "url": "https://aka.doubaocdn.com/s/Gf4jo63CqZ",
+  "mirror": "https://aka.doubaocdn.com/s/Gf4jo63CqZ",
+  "sha256": "93357230bd9f52d25d8aefcda8e37e19f76c11224b990ed28f41bb9bf718b5c3",
+  "notes": "v0.9.81：车机地址右侧的「自动连接」由状态标识改为可点击按钮；点一下先打断上一条在跑的会话并关闭旧 SSH，再按当前地址重新连接；已连接态再点可重连，地址未配置时置灰不可点。其余报文与行为未改，界面待实机复核。",
+  "size": 23227602
 }
