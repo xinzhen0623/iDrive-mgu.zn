@@ -1,9 +1,9 @@
 {
-  "version": "0.9.73",
-  "versionCode": 83,
-  "url": "https://aka.doubaocdn.com/s/3eJWGGgDOU",
-  "mirror": "https://aka.doubaocdn.com/s/87kda7Mk7d",
-  "sha256": "1280ce4ad5e67323fe08b1477f37ff942f71d5595abe34cc9bd721b3fdeae4ec",
-  "notes": "v0.9.73：小程序中心接入「故障检测」，点格子进完整故障码扫描页（广播→点名全车→认型号→探活→会话重试），进页自动开扫；拓扑、逐条 DTC、当前/历史状态、单清/全清、报告导出都在。已接入 2/6（空气悬架、故障检测）。",
-  "size": 20842393
+  "version": "0.9.74",
+  "versionCode": 84,
+  "url": "https://aka.doubaocdn.com/s/p7NJqbEmLA",
+  "mirror": "https://aka.doubaocdn.com/s/CCBofpaHnT",
+  "sha256": "105467a19d8a0124ea0e5c7d55fd4301be318f547a7e95a4b76917fb2eea7af2",
+  "notes": "v0.9.74：故障检测照车机 dtc_scanner 重做（19 02 广播+22 F1 50 认型号+14 FF FF FF 广播/逐单元/扩展会话重试，清完即重扫，清全部需 5 秒内按两次）；小程序六格全接入：空气悬架、故障检测、暖机助手（OBD 01 05/5C/0C/0D）、EDrive 12V（F442 候选+56F0/59AA/5854/5852/40A9）、保养信息 CBS（22 1001 读 KOMBI/DME/DSC，只读）、G 值（手机 IMU，页内标注）。依赖整车 CAN 信号的项（变速箱油温、整车纵向加速度、Check Control）不做不编。",
+  "size": 21417763
 }
