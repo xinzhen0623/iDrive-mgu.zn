@@ -1,9 +1,9 @@
 {
-  "version": "0.9.77",
-  "versionCode": 87,
-  "url": "https://aka.doubaocdn.com/s/raBYQqAhQm",
-  "mirror": "https://aka.doubaocdn.com/s/zI0UXKzOVW",
-  "sha256": "b3170d5cfa61630353e7b0a3ee1c6263c136ab05299feffb095a16cea30bdcca",
-  "notes": "v0.9.77 抓包分析页：底层抽头实时录 HSFZ/DoIP 收发帧，中文解读+会话配对+学命令；可导入电脑版 CSV（表头自适应、单帧解包）；17 项单测通过，未经真车验证。",
-  "size": 23247864
+  "version": "0.9.78",
+  "versionCode": 88,
+  "url": "https://aka.doubaocdn.com/s/zjMskYC4KV",
+  "mirror": "https://aka.doubaocdn.com/s/zjMskYC4KV",
+  "sha256": "1d4ed4cf091e95ba8ac2c9003380987330cb4c8d36e21fe83a00489d94f9c526",
+  "notes": "v0.9.78 快捷服务页：实车抓取例程 7 组 + CBS 保养项复位可执行；11 条公开参考帧只列不执行；写侧两步确认、NRC 中文、逐步入流水；全部帧未在本车验证。",
+  "size": 23767708
 }
