@@ -1,9 +1,9 @@
 {
-  "version": "0.9.76",
-  "versionCode": 86,
-  "url": "https://aka.doubaocdn.com/s/VsyErhWcxg",
-  "mirror": "https://aka.doubaocdn.com/s/FfJsuriOCI",
-  "sha256": "62452772e26923750183e8d3b97843955bd8d443d4524b51b5cad92ccb69eb17",
-  "notes": "v0.9.76 故障检测对齐车机：内置 8.6 万条官方中文诊断文案，状态五级彩色胶囊；Check Control/合理性校验手机链路不可达。",
-  "size": 23205092
+  "version": "0.9.77",
+  "versionCode": 87,
+  "url": "https://aka.doubaocdn.com/s/raBYQqAhQm",
+  "mirror": "https://aka.doubaocdn.com/s/zI0UXKzOVW",
+  "sha256": "b3170d5cfa61630353e7b0a3ee1c6263c136ab05299feffb095a16cea30bdcca",
+  "notes": "v0.9.77 抓包分析页：底层抽头实时录 HSFZ/DoIP 收发帧，中文解读+会话配对+学命令；可导入电脑版 CSV（表头自适应、单帧解包）；17 项单测通过，未经真车验证。",
+  "size": 23247864
 }
