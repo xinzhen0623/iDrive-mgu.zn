@@ -1,9 +1,9 @@
 {
-  "version": "0.9.75",
-  "versionCode": 85,
-  "url": "https://aka.doubaocdn.com/s/8wkakCENOu",
-  "mirror": "https://aka.doubaocdn.com/s/VEKToMoVqf",
-  "sha256": "cf9c42ec5fcbfe180c39f50da7aa5048581a07e2a458b1c5004f481520660b69",
-  "notes": "v0.9.75：新增变速箱配置 ZF 8HP（EGS 0x18 只读：22 F150 认 SGBD；6000/6005/601D 油温与芯片温；6009/6008/DA34 转速；600C/DA2E 挡位、DA22 变矩器；19 02 0C 故障，不做适配复位）；新增 xDrive 工作室（LMV 0x19 22 DB32 前分动箱扭矩 s16×0.25 Nm，其余动态量为车机信号，页内标注不可用）。后排舒适走车机座椅/空调/RSE 服务、车辆网络读 MGU 本机 observer 文件，手机链路到不了，未做成死格；自适应/换挡图谱/直方图本版未铺开。",
-  "size": 20910743
+  "version": "0.9.76",
+  "versionCode": 86,
+  "url": "https://aka.doubaocdn.com/s/VsyErhWcxg",
+  "mirror": "https://aka.doubaocdn.com/s/FfJsuriOCI",
+  "sha256": "62452772e26923750183e8d3b97843955bd8d443d4524b51b5cad92ccb69eb17",
+  "notes": "v0.9.76：故障检测对齐车机 dtc_scanner。内置官方诊断文案全量中文映射 86,735 条（含 19 条人工覆盖），整句精确命中优先，长尾未命中再回退术语直译，都没有保留英文原文；状态分级照车机 statusInfo 重排为五级——当前故障/警告灯（红）、待定/已存储（黄）、历史（灰），列表彩色胶囊标出，不再罗列状态位串；中文说明下保留一行英文原文便于核对。Check Control 车辆检查信息、合理性校验依赖车机整车信号（KombiInterface/CDS），手机链路不可达，未做；读不到的 DID/报文留空标注，不编数值。",
+  "size": 23205092
 }
