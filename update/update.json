@@ -1,9 +1,9 @@
 {
-  "version": "0.9.75",
-  "versionCode": 85,
-  "url": "https://aka.doubaocdn.com/s/8wkakCENOu",
-  "mirror": "https://aka.doubaocdn.com/s/VEKToMoVqf",
-  "sha256": "cf9c42ec5fcbfe180c39f50da7aa5048581a07e2a458b1c5004f481520660b69",
-  "notes": "v0.9.75 新增变速箱配置与 xDrive 工作室两个只读小程序；后排舒适、车辆网络手机链路不可达。",
-  "size": 20910743
+  "version": "0.9.76",
+  "versionCode": 86,
+  "url": "https://aka.doubaocdn.com/s/VsyErhWcxg",
+  "mirror": "https://aka.doubaocdn.com/s/FfJsuriOCI",
+  "sha256": "62452772e26923750183e8d3b97843955bd8d443d4524b51b5cad92ccb69eb17",
+  "notes": "v0.9.76 故障检测对齐车机：内置 8.6 万条官方中文诊断文案，状态五级彩色胶囊；Check Control/合理性校验手机链路不可达。",
+  "size": 23205092
 }
