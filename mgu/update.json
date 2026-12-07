@@ -1,9 +1,9 @@
 {
-  "version": "0.9.76",
-  "versionCode": 86,
-  "url": "https://aka.doubaocdn.com/s/VsyErhWcxg",
-  "mirror": "https://aka.doubaocdn.com/s/FfJsuriOCI",
-  "sha256": "62452772e26923750183e8d3b97843955bd8d443d4524b51b5cad92ccb69eb17",
-  "notes": "v0.9.76：故障检测对齐车机 dtc_scanner。内置官方诊断文案全量中文映射 86,735 条（含 19 条人工覆盖），整句精确命中优先，长尾未命中再回退术语直译，都没有保留英文原文；状态分级照车机 statusInfo 重排为五级——当前故障/警告灯（红）、待定/已存储（黄）、历史（灰），列表彩色胶囊标出，不再罗列状态位串；中文说明下保留一行英文原文便于核对。Check Control 车辆检查信息、合理性校验依赖车机整车信号（KombiInterface/CDS），手机链路不可达，未做；读不到的 DID/报文留空标注，不编数值。",
-  "size": 23205092
+  "version": "0.9.77",
+  "versionCode": 87,
+  "url": "https://aka.doubaocdn.com/s/raBYQqAhQm",
+  "mirror": "https://aka.doubaocdn.com/s/zI0UXKzOVW",
+  "sha256": "b3170d5cfa61630353e7b0a3ee1c6263c136ab05299feffb095a16cea30bdcca",
+  "notes": "v0.9.77：新增「抓包分析」页。① 实时录：在 HSFZ/DoIP 收发最底层加抽头，诊断页、UDS 控制台、刷写、小程序发出去的每条请求和车机回的每条应答都进同一张表（时间/方向/源→目的/原始数据/中文解读）；② 导入：电脑版导出的 bmw_capture_frames.csv 直接读，表头自适应，uds 列空时按 D-CAN 单帧解包；③ 学命令：请求-应答配成会话（7F xx 78 继续等，不当结论），按地址+命令去重给出次数/成功/被拒/平均耗时，点一条复制；④ 汇总：成功/被拒/无应答、按服务统计、NRC 排行、最慢一次；⑤ 过滤：全部/看发送/看应答/看被拒 + 关键词；⑥ 导出 CSV，点行看详情、长按复制。17 项单测通过；未经真车连车验证。",
+  "size": 23247864
 }
