@@ -1,9 +1,9 @@
 {
-  "version": "0.9.78",
-  "versionCode": 88,
-  "url": "https://aka.doubaocdn.com/s/zjMskYC4KV",
-  "mirror": "https://aka.doubaocdn.com/s/zjMskYC4KV",
-  "sha256": "1d4ed4cf091e95ba8ac2c9003380987330cb4c8d36e21fe83a00489d94f9c526",
-  "notes": "v0.9.78 快捷服务页：实车抓取例程 7 组 + CBS 保养项复位可执行；11 条公开参考帧只列不执行；写侧两步确认、NRC 中文、逐步入流水；全部帧未在本车验证。",
-  "size": 23767708
+  "version": "0.9.79",
+  "versionCode": 89,
+  "url": "https://aka.doubaocdn.com/s/VMg0Yclnp3",
+  "mirror": "https://aka.doubaocdn.com/s/VMg0Yclnp3",
+  "sha256": "e987d397f410779082477675d1147065af706679253b9998139bf03f47d7de55",
+  "notes": "v0.9.79 主界面导航重构：车架号并入地址卡；连接/断开/私钥导出并入登录凭据；镜像刷写与 SSH 通道合并；CarPlay、应用商店移入应用页；去掉重复更新卡；更新检查/下载安装/清单地址收进关于版本。功能报文未改，界面待实机复核。",
+  "size": 23227212
 }
