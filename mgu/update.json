@@ -1,9 +1,9 @@
 {
-  "version": "0.9.77",
-  "versionCode": 87,
-  "url": "https://aka.doubaocdn.com/s/raBYQqAhQm",
-  "mirror": "https://aka.doubaocdn.com/s/zI0UXKzOVW",
-  "sha256": "b3170d5cfa61630353e7b0a3ee1c6263c136ab05299feffb095a16cea30bdcca",
-  "notes": "v0.9.77：新增「抓包分析」页。① 实时录：在 HSFZ/DoIP 收发最底层加抽头，诊断页、UDS 控制台、刷写、小程序发出去的每条请求和车机回的每条应答都进同一张表（时间/方向/源→目的/原始数据/中文解读）；② 导入：电脑版导出的 bmw_capture_frames.csv 直接读，表头自适应，uds 列空时按 D-CAN 单帧解包；③ 学命令：请求-应答配成会话（7F xx 78 继续等，不当结论），按地址+命令去重给出次数/成功/被拒/平均耗时，点一条复制；④ 汇总：成功/被拒/无应答、按服务统计、NRC 排行、最慢一次；⑤ 过滤：全部/看发送/看应答/看被拒 + 关键词；⑥ 导出 CSV，点行看详情、长按复制。17 项单测通过；未经真车连车验证。",
-  "size": 23247864
+  "version": "0.9.78",
+  "versionCode": 88,
+  "url": "https://aka.doubaocdn.com/s/zjMskYC4KV",
+  "mirror": "https://aka.doubaocdn.com/s/zjMskYC4KV",
+  "sha256": "1d4ed4cf091e95ba8ac2c9003380987330cb4c8d36e21fe83a00489d94f9c526",
+  "notes": "v0.9.78：新增「快捷服务」小程序页。① 实车抓取例程 7 组：BDC 氛围灯寻址、HU 组件初始化、48V 碰撞复位、BDC FlexRay 重置、火花塞复位、动态传感器试运行，另两条截图遗留帧只展示不执行；② CBS 保养项复位（KOMBI 0x60，计数器 id 可选，先查可复位项再复位回读）；③ 11 条公开资料参考帧（电瓶注册、变速箱学习值、方向角匹配、雨量初始化、统计量复位等），帧未钉死不提供执行；④ 写侧两步确认，NRC 翻中文，每步入请求流水。全部帧未在本车验证。",
+  "size": 23767708
 }
