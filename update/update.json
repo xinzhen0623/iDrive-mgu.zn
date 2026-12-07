@@ -1,9 +1,9 @@
 {
-  "version": "0.9.73",
-  "versionCode": 83,
-  "url": "https://aka.doubaocdn.com/s/3eJWGGgDOU",
-  "mirror": "https://aka.doubaocdn.com/s/87kda7Mk7d",
-  "sha256": "1280ce4ad5e67323fe08b1477f37ff942f71d5595abe34cc9bd721b3fdeae4ec",
-  "notes": "v0.9.73 小程序中心接入故障检测。",
-  "size": 20842393
+  "version": "0.9.74",
+  "versionCode": 84,
+  "url": "https://aka.doubaocdn.com/s/p7NJqbEmLA",
+  "mirror": "https://aka.doubaocdn.com/s/CCBofpaHnT",
+  "sha256": "105467a19d8a0124ea0e5c7d55fd4301be318f547a7e95a4b76917fb2eea7af2",
+  "notes": "v0.9.74 故障检测按车机小程序重做，小程序六格全接入。",
+  "size": 21417763
 }
