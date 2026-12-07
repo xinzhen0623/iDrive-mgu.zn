@@ -1,9 +1,9 @@
 {
-  "version": "0.9.81",
-  "versionCode": 91,
-  "url": "https://aka.doubaocdn.com/s/Gf4jo63CqZ",
-  "mirror": "https://aka.doubaocdn.com/s/Gf4jo63CqZ",
-  "sha256": "93357230bd9f52d25d8aefcda8e37e19f76c11224b990ed28f41bb9bf718b5c3",
-  "notes": "v0.9.81：车机地址右侧的「自动连接」由状态标识改为可点击按钮；点一下先打断上一条在跑的会话并关闭旧 SSH，再按当前地址重新连接；已连接态再点可重连，地址未配置时置灰不可点。其余报文与行为未改，界面待实机复核。",
-  "size": 23227602
+  "version": "0.9.82",
+  "versionCode": 92,
+  "url": "https://aka.doubaocdn.com/s/eKhVITe1aW",
+  "mirror": "https://aka.doubaocdn.com/s/eKhVITe1aW",
+  "sha256": "d421c81e05fe62bd13201e37d8c9074cb475f2dbae888cb1e9c7d3f873d53332",
+  "notes": "v0.9.82：① CAFD 探测订正报告边界说明（已内置 M7F1 走 27 02，不发 2E/写服务）；② CarPlay 投屏对齐上游 main，producer 与 component.json 逐字节一致，内置上游车内开关 App（可选安装、失败仅告警不阻断投屏），新增 SOURCE_REF 来源与哈希台账便于后续核对更新；③ 商店源解析支持 components[] 的中文标题与按清单补读版本，raw 镜像兜底增加 ghfast.top 第二通道。未实车项待装机复核。",
+  "size": 23787269
 }
