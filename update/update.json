@@ -1,9 +1,9 @@
 {
-  "version": "0.9.74",
-  "versionCode": 84,
-  "url": "https://aka.doubaocdn.com/s/p7NJqbEmLA",
-  "mirror": "https://aka.doubaocdn.com/s/CCBofpaHnT",
-  "sha256": "105467a19d8a0124ea0e5c7d55fd4301be318f547a7e95a4b76917fb2eea7af2",
-  "notes": "v0.9.74 故障检测按车机小程序重做，小程序六格全接入。",
-  "size": 21417763
+  "version": "0.9.75",
+  "versionCode": 85,
+  "url": "https://aka.doubaocdn.com/s/8wkakCENOu",
+  "mirror": "https://aka.doubaocdn.com/s/VEKToMoVqf",
+  "sha256": "cf9c42ec5fcbfe180c39f50da7aa5048581a07e2a458b1c5004f481520660b69",
+  "notes": "v0.9.75 新增变速箱配置与 xDrive 工作室两个只读小程序；后排舒适、车辆网络手机链路不可达。",
+  "size": 20910743
 }
