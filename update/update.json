@@ -1,9 +1,9 @@
 {
-  "version": "0.9.87",
-  "versionCode": 97,
-  "url": "https://aka.doubaocdn.com/s/X9mfkAe4Bd",
-  "mirror": "https://aka.doubaocdn.com/s/X9mfkAe4Bd",
-  "sha256": "54901f51a4089283b6e94522d7c296b5c97335c0754a05c8d6b4c4fc6e1f837f",
-  "notes": "v0.9.87：状态行区分 SSH 与诊断链路；DTC 中文库与电脑版同源核对完毕（86735 条全量迁移）；新增数据流页，OBD 01 标准 PID 14 项实时读数，私有 DID 待实测标定。",
-  "size": 23317171
+  "version": "0.9.88",
+  "versionCode": 98,
+  "url": "https://aka.doubaocdn.com/s/6H9ZjlmEWo",
+  "mirror": "https://aka.doubaocdn.com/s/6H9ZjlmEWo",
+  "sha256": "75e6efb93a3e8cb814999d7cc891e23bfc7eb40fa781e116277f25e01a3ce0de",
+  "notes": "v0.9.88：状态行去重复 IP 并直接显示电瓶电压（只有诊断链路也能读）；小程序页/变速箱/暖机助手三档极速刷新 1s/0.5s/0.25s；变速箱 DID 合并读 + 故障码降频；数据流新增 VANOS 与电子气门共 123 项 DME 私有 DID，可逐项勾选、扫全部单元；发动机读取失败自动退逐条、切 10 03、换 0x13 重试。",
+  "size": 23296634
 }
