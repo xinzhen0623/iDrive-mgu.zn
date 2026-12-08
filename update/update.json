@@ -1,9 +1,9 @@
 {
-  "version": "0.9.85",
-  "versionCode": 95,
-  "url": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
-  "mirror": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
-  "sha256": "60acd218c544f43afadbaf30e64964261666cef9318a681024f94d410a064efd",
-  "notes": "v0.9.85：快捷服务顶部常驻结果与流水（成功/失败一眼可见、每步请求应答、自动滚到底）；车架号多来源统一落点（广播 VIN、车机文件、22 F1 90、手填）并本地存档，重启后恢复；开始刷写前先现读车架号，读不到才弹框手填；左上角状态按真实 SSH 会话刷新，连上后自动显示电瓶电压。",
-  "size": 23302433
+  "version": "0.9.86",
+  "versionCode": 96,
+  "url": "https://aka.doubaocdn.com/s/ayTj43Li9q",
+  "mirror": "https://aka.doubaocdn.com/s/ayTj43Li9q",
+  "sha256": "f8d571c6804297da116b0e1e0bb9ab4c3b76e6b2fa49c2cd95082bac65395165",
+  "notes": "v0.9.86：自动连接修复——探测只把车机 IP 当候选，连之前逐个验 22（真回 SSH banner 才算）；22 全没开会自动跑一遍「开 SSH」再验再连，不再拿没开的口硬连报 ECONNREFUSED。",
+  "size": 23258171
 }
