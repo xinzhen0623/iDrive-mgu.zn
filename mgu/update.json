@@ -1,9 +1,9 @@
 {
-  "version": "0.9.84",
-  "versionCode": 94,
-  "url": "https://aka.doubaocdn.com/s/NoAJRj8kSP",
-  "mirror": "https://aka.doubaocdn.com/s/NoAJRj8kSP",
-  "sha256": "a70f85e8fc4bdf5326a25a1d4af8e3b4a958342e8f4652508a8e72f4405bad8c",
-  "notes": "v0.9.84：①自动连接第二次点击立刻打断上一轮（独立句柄抢占，不排队；旧流程在新流程开局前退干净）；②连接提速——新增上次地址快速复查（22 回 SSH banner 就直连，约 1 秒），完整探测广播窗口缩到 1.5 秒、等网卡 IP 上限缩到 6 秒；③日志去掉「目标 root@…」一行，失败只在末尾报一条。",
-  "size": 23704655
+  "version": "0.9.85",
+  "versionCode": 95,
+  "url": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
+  "mirror": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
+  "sha256": "60acd218c544f43afadbaf30e64964261666cef9318a681024f94d410a064efd",
+  "notes": "v0.9.85：①快捷服务页顶部常驻「最近结果」+ 流水（成功绿/失败红、每步请求应答、自动滚到底），不再点了没反馈；②车架号统一落点——广播 VIN / 车机文件系统 / 22 F1 90 / 手填，读到就同时写进车辆信息与车机地址两处并本地存档，重启后自动恢复；③点「开始刷写」若还没有车架号会先现读一次（文件系统 → 22 F1 90），仍读不到才弹框手填，不再只提示一句未读到；④左上角状态每 8 秒比对真实 SSH 会话，连上后自动追加电瓶电压（读不到就不显示数字）。",
+  "size": 23302433
 }
