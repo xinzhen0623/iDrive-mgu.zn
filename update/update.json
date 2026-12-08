@@ -1,9 +1,9 @@
 {
-  "version": "0.9.84",
-  "versionCode": 94,
-  "url": "https://aka.doubaocdn.com/s/NoAJRj8kSP",
-  "mirror": "https://aka.doubaocdn.com/s/NoAJRj8kSP",
-  "sha256": "a70f85e8fc4bdf5326a25a1d4af8e3b4a958342e8f4652508a8e72f4405bad8c",
-  "notes": "v0.9.84：自动连接再点一次立即打断上一轮（独立句柄抢占、不排队）；提速：先复查上次地址（22 回 SSH banner 就直连，约 1 秒），完整探测广播窗口 1.5 秒、等网卡 IP 上限 6 秒；日志不再打印「目标 root@…」，失败只留末尾一条。",
-  "size": 23704655
+  "version": "0.9.85",
+  "versionCode": 95,
+  "url": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
+  "mirror": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
+  "sha256": "60acd218c544f43afadbaf30e64964261666cef9318a681024f94d410a064efd",
+  "notes": "v0.9.85：快捷服务顶部常驻结果与流水（成功/失败一眼可见、每步请求应答、自动滚到底）；车架号多来源统一落点（广播 VIN、车机文件、22 F1 90、手填）并本地存档，重启后恢复；开始刷写前先现读车架号，读不到才弹框手填；左上角状态按真实 SSH 会话刷新，连上后自动显示电瓶电压。",
+  "size": 23302433
 }
