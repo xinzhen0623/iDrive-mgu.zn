@@ -1,9 +1,9 @@
 {
-  "version": "0.9.82",
-  "versionCode": 92,
-  "url": "https://aka.doubaocdn.com/s/eKhVITe1aW",
-  "mirror": "https://aka.doubaocdn.com/s/eKhVITe1aW",
-  "sha256": "d421c81e05fe62bd13201e37d8c9074cb475f2dbae888cb1e9c7d3f873d53332",
-  "notes": "v0.9.82：CAFD 探测报告口径订正；CarPlay 投屏对齐上游 main（producer/component 逐字节一致），内置上游车内开关 App（可选、失败仅告警），新增 SOURCE_REF 台账；商店源支持 components[] 中文标题与版本补读，镜像兜底加 ghfast.top。未实车项待复核。",
-  "size": 23787269
+  "version": "0.9.83",
+  "versionCode": 93,
+  "url": "https://aka.doubaocdn.com/s/FWAMVUsf93",
+  "mirror": "https://aka.doubaocdn.com/s/FWAMVUsf93",
+  "sha256": "0bb11382624328b0e396ecec3daf6aab82f429c00f60da2518ea7749dda7f95c",
+  "notes": "v0.9.83：自动连接改为先探明车机再连（广播 6811→已知地址→验 HSFZ→扫 /24→深度 169.254/16→22 banner 认机），不再拿旧地址直连；点击先打断上一条再重探。手动连接与自动连接共用连接段。",
+  "size": 23246561
 }
