@@ -1,9 +1,9 @@
 {
   "version": "0.9.87",
   "versionCode": 97,
-  "url": "https://aka.doubaocdn.com/s/EI4LRyqYPA",
-  "mirror": "https://aka.doubaocdn.com/s/EI4LRyqYPA",
-  "sha256": "dfcf4635c5db2b5c46970a58d3f4987e8cf6679b8636c3b73ff3e5dade0c1c34",
+  "url": "https://aka.doubaocdn.com/s/X9mfkAe4Bd",
+  "mirror": "https://aka.doubaocdn.com/s/X9mfkAe4Bd",
+  "sha256": "54901f51a4089283b6e94522d7c296b5c97335c0754a05c8d6b4c4fc6e1f837f",
   "notes": "v0.9.87：1）左上角状态区分两条链路：SSH 22 连上显示「已连接」，只通诊断网关显示「诊断已连（SSH 未开）」，不再诊断已通却一直挂未连接；2）故障码汉化核对：中文库 86735 条与电脑版同一份已全部迁移，缺文本的码是英文库本身未收录，兜底文案已写明可复制到 ISTA 查；3）新增「数据流」小程序页：DME 0x12 走 OBD 服务 01 标准 PID（转速/车速/温度/负荷/压力/MAF/电压/点火提前角等 14 项），1.5 秒刷新，不答的显示「—」，私有 DID 待本车实测标定后再补。",
-  "size": 23268814
+  "size": 23317171
 }
