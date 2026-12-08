@@ -1,9 +1,9 @@
 {
   "version": "0.9.87",
   "versionCode": 97,
-  "url": "https://aka.doubaocdn.com/s/EI4LRyqYPA",
-  "mirror": "https://aka.doubaocdn.com/s/EI4LRyqYPA",
-  "sha256": "dfcf4635c5db2b5c46970a58d3f4987e8cf6679b8636c3b73ff3e5dade0c1c34",
+  "url": "https://aka.doubaocdn.com/s/X9mfkAe4Bd",
+  "mirror": "https://aka.doubaocdn.com/s/X9mfkAe4Bd",
+  "sha256": "54901f51a4089283b6e94522d7c296b5c97335c0754a05c8d6b4c4fc6e1f837f",
   "notes": "v0.9.87：状态行区分 SSH 与诊断链路；DTC 中文库与电脑版同源核对完毕（86735 条全量迁移）；新增数据流页，OBD 01 标准 PID 14 项实时读数，私有 DID 待实测标定。",
-  "size": 23268814
+  "size": 23317171
 }
