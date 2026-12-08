@@ -1,9 +1,9 @@
 {
-  "version": "0.9.82",
-  "versionCode": 92,
-  "url": "https://aka.doubaocdn.com/s/eKhVITe1aW",
-  "mirror": "https://aka.doubaocdn.com/s/eKhVITe1aW",
-  "sha256": "d421c81e05fe62bd13201e37d8c9074cb475f2dbae888cb1e9c7d3f873d53332",
-  "notes": "v0.9.82：① CAFD 探测订正报告边界说明（已内置 M7F1 走 27 02，不发 2E/写服务）；② CarPlay 投屏对齐上游 main，producer 与 component.json 逐字节一致，内置上游车内开关 App（可选安装、失败仅告警不阻断投屏），新增 SOURCE_REF 来源与哈希台账便于后续核对更新；③ 商店源解析支持 components[] 的中文标题与按清单补读版本，raw 镜像兜底增加 ghfast.top 第二通道。未实车项待装机复核。",
-  "size": 23787269
+  "version": "0.9.83",
+  "versionCode": 93,
+  "url": "https://aka.doubaocdn.com/s/FWAMVUsf93",
+  "mirror": "https://aka.doubaocdn.com/s/FWAMVUsf93",
+  "sha256": "0bb11382624328b0e396ecec3daf6aab82f429c00f60da2518ea7749dda7f95c",
+  "notes": "v0.9.83：重写「自动连接」算法——恢复原「自动探测主机」那套流程（广播 6811 → 已知地址并发筛口 → 验 HSFZ → 扫本机 /24 → 深度扫 169.254/16 → 从 22 回 SSH banner 认车机），探到才连，不再拿输入框里上次的旧地址直连；按钮恒可点，点一下先取消上一条流程与旧 SSH 再重探重连。手动「连接」与「自动连接」共用同一段 SSH 连接与 VIN 读取。",
+  "size": 23246561
 }
