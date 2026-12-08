@@ -1,9 +1,9 @@
 {
-  "version": "0.9.85",
-  "versionCode": 95,
-  "url": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
-  "mirror": "https://aka.doubaocdn.com/s/PVvtA1UVRl",
-  "sha256": "60acd218c544f43afadbaf30e64964261666cef9318a681024f94d410a064efd",
-  "notes": "v0.9.85：①快捷服务页顶部常驻「最近结果」+ 流水（成功绿/失败红、每步请求应答、自动滚到底），不再点了没反馈；②车架号统一落点——广播 VIN / 车机文件系统 / 22 F1 90 / 手填，读到就同时写进车辆信息与车机地址两处并本地存档，重启后自动恢复；③点「开始刷写」若还没有车架号会先现读一次（文件系统 → 22 F1 90），仍读不到才弹框手填，不再只提示一句未读到；④左上角状态每 8 秒比对真实 SSH 会话，连上后自动追加电瓶电压（读不到就不显示数字）。",
-  "size": 23302433
+  "version": "0.9.86",
+  "versionCode": 96,
+  "url": "https://aka.doubaocdn.com/s/ayTj43Li9q",
+  "mirror": "https://aka.doubaocdn.com/s/ayTj43Li9q",
+  "sha256": "f8d571c6804297da116b0e1e0bb9ab4c3b76e6b2fa49c2cd95082bac65395165",
+  "notes": "v0.9.86：修复自动连接——22 F1 01 只说车机 IP 候选，不再当成 22 已开；连前对每个候选验 22（必须真回 SSH banner）才连；22 全没开就先自动跑一遍「开 SSH（诊断 enroll）」再验再连。日志不再出现「22 能连」的假确认，也不会再连到没开的 22 报 ECONNREFUSED。",
+  "size": 23258171
 }
