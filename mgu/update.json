@@ -1,9 +1,9 @@
 {
-  "version": "0.9.83",
-  "versionCode": 93,
-  "url": "https://aka.doubaocdn.com/s/FWAMVUsf93",
-  "mirror": "https://aka.doubaocdn.com/s/FWAMVUsf93",
-  "sha256": "0bb11382624328b0e396ecec3daf6aab82f429c00f60da2518ea7749dda7f95c",
-  "notes": "v0.9.83：重写「自动连接」算法——恢复原「自动探测主机」那套流程（广播 6811 → 已知地址并发筛口 → 验 HSFZ → 扫本机 /24 → 深度扫 169.254/16 → 从 22 回 SSH banner 认车机），探到才连，不再拿输入框里上次的旧地址直连；按钮恒可点，点一下先取消上一条流程与旧 SSH 再重探重连。手动「连接」与「自动连接」共用同一段 SSH 连接与 VIN 读取。",
-  "size": 23246561
+  "version": "0.9.84",
+  "versionCode": 94,
+  "url": "https://aka.doubaocdn.com/s/NoAJRj8kSP",
+  "mirror": "https://aka.doubaocdn.com/s/NoAJRj8kSP",
+  "sha256": "a70f85e8fc4bdf5326a25a1d4af8e3b4a958342e8f4652508a8e72f4405bad8c",
+  "notes": "v0.9.84：①自动连接第二次点击立刻打断上一轮（独立句柄抢占，不排队；旧流程在新流程开局前退干净）；②连接提速——新增上次地址快速复查（22 回 SSH banner 就直连，约 1 秒），完整探测广播窗口缩到 1.5 秒、等网卡 IP 上限缩到 6 秒；③日志去掉「目标 root@…」一行，失败只在末尾报一条。",
+  "size": 23704655
 }
