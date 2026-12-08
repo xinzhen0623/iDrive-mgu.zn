@@ -1,9 +1,9 @@
 {
-  "version": "0.9.86",
-  "versionCode": 96,
-  "url": "https://aka.doubaocdn.com/s/ayTj43Li9q",
-  "mirror": "https://aka.doubaocdn.com/s/ayTj43Li9q",
-  "sha256": "f8d571c6804297da116b0e1e0bb9ab4c3b76e6b2fa49c2cd95082bac65395165",
-  "notes": "v0.9.86：自动连接修复——探测只把车机 IP 当候选，连之前逐个验 22（真回 SSH banner 才算）；22 全没开会自动跑一遍「开 SSH」再验再连，不再拿没开的口硬连报 ECONNREFUSED。",
-  "size": 23258171
+  "version": "0.9.87",
+  "versionCode": 97,
+  "url": "https://aka.doubaocdn.com/s/EI4LRyqYPA",
+  "mirror": "https://aka.doubaocdn.com/s/EI4LRyqYPA",
+  "sha256": "dfcf4635c5db2b5c46970a58d3f4987e8cf6679b8636c3b73ff3e5dade0c1c34",
+  "notes": "v0.9.87：状态行区分 SSH 与诊断链路；DTC 中文库与电脑版同源核对完毕（86735 条全量迁移）；新增数据流页，OBD 01 标准 PID 14 项实时读数，私有 DID 待实测标定。",
+  "size": 23268814
 }
