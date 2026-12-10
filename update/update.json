@@ -1,9 +1,9 @@
 {
-  "version": "0.9.94",
-  "versionCode": 104,
-  "url": "https://aka.doubaocdn.com/s/MGdB70zJnf",
-  "mirror": "https://aka.doubaocdn.com/s/MGdB70zJnf",
-  "sha256": "7a2d8d45711ba51def2c555aef1f62787619f18c79e7c1bef0de3b83decf0f3f",
-  "notes": "v0.9.94：空气悬架等级改读 DC11（失败再退 D8EC），不再因 D8EC 回 0x0C 报红；0x0C 如实标为厂商私有拒绝码；自动连接改并行验 22，1.6 秒出结果；首次连接开 SSH 转后台，不再卡界面。",
-  "size": 23310677
+  "version": "0.9.95",
+  "versionCode": 105,
+  "url": "https://aka.doubaocdn.com/s/idAwCJlXle",
+  "mirror": "https://aka.doubaocdn.com/s/idAwCJlXle",
+  "sha256": "cc223361b3f4db13cc9c249a505bebdb553f1ce282636e6dfd60f5e53cf48f28",
+  "notes": "v0.9.95：连接代码已还原为 0.9.93（串行探测 + 同步开 SSH），保留空气悬架等级读 DC11 与 NRC 0x0C 文案修正。",
+  "size": 23307195
 }
