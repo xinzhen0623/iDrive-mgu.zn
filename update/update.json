@@ -1,9 +1,9 @@
 {
-  "version": "0.9.91",
-  "versionCode": 101,
-  "url": "https://aka.doubaocdn.com/s/XuDiP6FuUI",
-  "mirror": "https://aka.doubaocdn.com/s/XuDiP6FuUI",
-  "sha256": "b114e0dfd784d676748c2433fe36763e7bc6f3046c39d979b1077461f422cfcc",
-  "notes": "v0.9.91：中文取值改成 精确码→官方整句表→术语直译；批量22F150没回的单元再单点补问型号；单元行标出型号是否已识别。",
-  "size": 23303187
+  "version": "0.9.92",
+  "versionCode": 102,
+  "url": "https://aka.doubaocdn.com/s/Q1bM853PSW",
+  "mirror": "https://aka.doubaocdn.com/s/Q1bM853PSW",
+  "sha256": "a66873cbb76c0dd345af593380b706f65a991c25473e1d1eff2aae94e5c69724",
+  "notes": "v0.9.92：开扫前先等 8.6 万条整句表就绪（以前丢后台就开扫，前几十条只能走术语直译）；两页合并为同一翻译入口；按宝马术语校正整句表（Coding→设码、variant→型号、散热器百叶窗、燃油箱、故障语序等 70 条规则）；维护页去掉故障码诊断卡片，改为「进入故障检测」直接进小程序页。",
+  "size": 23405481
 }
