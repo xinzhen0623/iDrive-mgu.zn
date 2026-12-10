@@ -1,9 +1,9 @@
 {
-  "version": "0.9.94",
-  "versionCode": 104,
-  "url": "https://aka.doubaocdn.com/s/MGdB70zJnf",
-  "mirror": "https://aka.doubaocdn.com/s/MGdB70zJnf",
-  "sha256": "7a2d8d45711ba51def2c555aef1f62787619f18c79e7c1bef0de3b83decf0f3f",
-  "notes": "v0.9.94：三处改。1）空气悬架页「等级」不再报红——等级改成先读 DC11（下发等级写的就是这条，车机肯定认），读不到再退回 D8EC；实车这台 VDP 对 D8EC 回 7F 22 0C，0x0C 不是 ISO 14229 标准码，已在 NRC 表里如实标注为厂商私有拒绝码，不再显示「未收录」；等级确实读不到时只在「当前等级」那一行写说明，不再弹黄色错误条。2）自动连接提速：以前逐个地址串行验 22（每个最坏 connect 800ms + 读 1200ms，5 个地址能拖到 10 秒），现在协程并行验、谁先回 SSH banner 就选谁，1.6 秒内出结论。3）首次连接时 22 一个都没开（车机 debug 未激活）→ 开 SSH（A0 FD enroll）改到后台跑，不再卡住连接流程，界面照常可用；开好后在 3 秒内自动轮询 22 并登录，日志里能看到每一步。",
-  "size": 23310677
+  "version": "0.9.95",
+  "versionCode": 105,
+  "url": "https://aka.doubaocdn.com/s/idAwCJlXle",
+  "mirror": "https://aka.doubaocdn.com/s/idAwCJlXle",
+  "sha256": "cc223361b3f4db13cc9c249a505bebdb553f1ce282636e6dfd60f5e53cf48f28",
+  "notes": "v0.9.95：回退 0.9.94 的连接改动（自动连接并行验 22、首次开 SSH 转后台那套），MainActivity 恢复为 0.9.93 的串行探测 + 同步 enrol 流程，避免连接链路出现新问题。保留 0.9.94 里与连接无关的两处：空气悬架页等级改读 DC11（失败再退 D8EC，不再因 D8EC 回 0x0C 弹黄色错误条）；NRC 0x0C 如实标为厂商私有拒绝码，不再显示「未收录」。",
+  "size": 23307195
 }
