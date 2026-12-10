@@ -1,9 +1,9 @@
 {
-  "version": "0.9.90",
-  "versionCode": 100,
-  "url": "https://aka.doubaocdn.com/s/2XUFKgPJiO",
-  "mirror": "https://aka.doubaocdn.com/s/2XUFKgPJiO",
-  "sha256": "dd9f37a9366c1256ad0a63d9ff562f361394d830d1456e517bd88a292678edff",
-  "notes": "v0.9.90：故障码汉化补全——主扫描页接上8.6万条官方整句中文表（与车机同一份）；查表链补到型号表→地址表→同址全型号表→全库表→跨地址扫描；照ISTA补20条精确码；译后润色修机翻固定句式；日志新增中文覆盖统计。",
-  "size": 23352317
+  "version": "0.9.91",
+  "versionCode": 101,
+  "url": "https://aka.doubaocdn.com/s/XuDiP6FuUI",
+  "mirror": "https://aka.doubaocdn.com/s/XuDiP6FuUI",
+  "sha256": "b114e0dfd784d676748c2433fe36763e7bc6f3046c39d979b1077461f422cfcc",
+  "notes": "v0.9.91：中文取值改成 精确码→官方整句表→术语直译；批量22F150没回的单元再单点补问型号；单元行标出型号是否已识别。",
+  "size": 23303187
 }
