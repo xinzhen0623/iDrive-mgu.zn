@@ -1,9 +1,9 @@
 {
-  "version": "0.9.89",
-  "versionCode": 99,
-  "url": "https://aka.doubaocdn.com/s/B6Yw9U9DbQ",
-  "mirror": "https://aka.doubaocdn.com/s/B6Yw9U9DbQ",
-  "sha256": "ac95b402a7fa234145ef7b72317d240228d64302fd2d77fd32a844403179ebe7",
-  "notes": "v0.9.89：修极速档刷新过快导致数值不显示——三页端到端节流（读完再排下一轮，不在 HSFZ 堆请求）；本轮没回的项沿用一帧前有效数值并浅灰标注；切单元清旧帧；修变速箱挡位表判空。",
-  "size": 23296440
+  "version": "0.9.90",
+  "versionCode": 100,
+  "url": "https://aka.doubaocdn.com/s/2XUFKgPJiO",
+  "mirror": "https://aka.doubaocdn.com/s/2XUFKgPJiO",
+  "sha256": "dd9f37a9366c1256ad0a63d9ff562f361394d830d1456e517bd88a292678edff",
+  "notes": "v0.9.90：故障码汉化补全——主扫描页接上8.6万条官方整句中文表（与车机同一份）；查表链补到型号表→地址表→同址全型号表→全库表→跨地址扫描；照ISTA补20条精确码；译后润色修机翻固定句式；日志新增中文覆盖统计。",
+  "size": 23352317
 }
