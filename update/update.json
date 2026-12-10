@@ -1,9 +1,9 @@
 {
-  "version": "0.9.92",
-  "versionCode": 102,
-  "url": "https://aka.doubaocdn.com/s/Q1bM853PSW",
-  "mirror": "https://aka.doubaocdn.com/s/Q1bM853PSW",
-  "sha256": "a66873cbb76c0dd345af593380b706f65a991c25473e1d1eff2aae94e5c69724",
-  "notes": "v0.9.92：开扫前先等 8.6 万条整句表就绪（以前丢后台就开扫，前几十条只能走术语直译）；两页合并为同一翻译入口；按宝马术语校正整句表（Coding→设码、variant→型号、散热器百叶窗、燃油箱、故障语序等 70 条规则）；维护页去掉故障码诊断卡片，改为「进入故障检测」直接进小程序页。",
-  "size": 23405481
+  "version": "0.9.93",
+  "versionCode": 103,
+  "url": "https://aka.doubaocdn.com/s/LTonvGDYQw",
+  "mirror": "https://aka.doubaocdn.com/s/LTonvGDYQw",
+  "sha256": "0b960e7f1c2b4c4aab17430c997ec5c62fd771ae5089e6041efcbcbf7f603cc2",
+  "notes": "v0.9.93：修空气悬架（VDP）页：主界面后台不再每 20 秒抢诊断会话；四条 DID 分开兜底不再一整挂；日志加锁不再闪退；busy 加 90 秒看门狗；进页即读。",
+  "size": 23884532
 }
