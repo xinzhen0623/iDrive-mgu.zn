@@ -1,9 +1,9 @@
 {
-  "version": "0.9.93",
-  "versionCode": 103,
-  "url": "https://aka.doubaocdn.com/s/LTonvGDYQw",
-  "mirror": "https://aka.doubaocdn.com/s/LTonvGDYQw",
-  "sha256": "0b960e7f1c2b4c4aab17430c997ec5c62fd771ae5089e6041efcbcbf7f603cc2",
-  "notes": "v0.9.93：修空气悬架（VDP）页：主界面后台不再每 20 秒抢诊断会话；四条 DID 分开兜底不再一整挂；日志加锁不再闪退；busy 加 90 秒看门狗；进页即读。",
-  "size": 23884532
+  "version": "0.9.94",
+  "versionCode": 104,
+  "url": "https://aka.doubaocdn.com/s/MGdB70zJnf",
+  "mirror": "https://aka.doubaocdn.com/s/MGdB70zJnf",
+  "sha256": "7a2d8d45711ba51def2c555aef1f62787619f18c79e7c1bef0de3b83decf0f3f",
+  "notes": "v0.9.94：空气悬架等级改读 DC11（失败再退 D8EC），不再因 D8EC 回 0x0C 报红；0x0C 如实标为厂商私有拒绝码；自动连接改并行验 22，1.6 秒出结果；首次连接开 SSH 转后台，不再卡界面。",
+  "size": 23310677
 }
