@@ -1,9 +1,9 @@
 {
-  "version": "0.9.95",
-  "versionCode": 105,
-  "url": "https://aka.doubaocdn.com/s/idAwCJlXle",
-  "mirror": "https://aka.doubaocdn.com/s/idAwCJlXle",
-  "sha256": "cc223361b3f4db13cc9c249a505bebdb553f1ce282636e6dfd60f5e53cf48f28",
-  "notes": "v0.9.95：连接代码已还原为 0.9.93（串行探测 + 同步开 SSH），保留空气悬架等级读 DC11 与 NRC 0x0C 文案修正。",
-  "size": 23307195
+  "version": "0.9.96",
+  "versionCode": 106,
+  "url": "https://aka.doubaocdn.com/s/6ngfu6FtOu",
+  "mirror": "https://aka.doubaocdn.com/s/6ngfu6FtOu",
+  "sha256": "43ca197eba3aadfd6a97397f72e299bee39b1d80a35c8848a838deddbba22dcb",
+  "notes": "v0.9.96：自动连接提速与修正——诊断口四路并行验（省约 30 秒）；认证被拒地址本轮不再重试；内置私钥被拒自动换出厂口令；连上才写 lastHost。",
+  "size": 23310082
 }
