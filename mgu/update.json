@@ -1,9 +1,9 @@
 {
-  "version": "0.9.95",
-  "versionCode": 105,
-  "url": "https://aka.doubaocdn.com/s/idAwCJlXle",
-  "mirror": "https://aka.doubaocdn.com/s/idAwCJlXle",
-  "sha256": "cc223361b3f4db13cc9c249a505bebdb553f1ce282636e6dfd60f5e53cf48f28",
-  "notes": "v0.9.95：回退 0.9.94 的连接改动（自动连接并行验 22、首次开 SSH 转后台那套），MainActivity 恢复为 0.9.93 的串行探测 + 同步 enrol 流程，避免连接链路出现新问题。保留 0.9.94 里与连接无关的两处：空气悬架页等级改读 DC11（失败再退 D8EC，不再因 D8EC 回 0x0C 弹黄色错误条）；NRC 0x0C 如实标为厂商私有拒绝码，不再显示「未收录」。",
-  "size": 23307195
+  "version": "0.9.96",
+  "versionCode": 106,
+  "url": "https://aka.doubaocdn.com/s/6ngfu6FtOu",
+  "mirror": "https://aka.doubaocdn.com/s/6ngfu6FtOu",
+  "sha256": "43ca197eba3aadfd6a97397f72e299bee39b1d80a35c8848a838deddbba22dcb",
+  "notes": "v0.9.96：按真机日志（51.8 秒失败、Auth fail）修自动连接。1）诊断口验证四路并行：以前 4 个候选逐个验 22 F1 01 / 22 F1 90，每个约 10 秒，光这一步就 40 秒；现在并发，整体只等最慢的一路。2）认证被拒的地址进黑名单：以前快速连失败后，最后一刻又把同一个地址拿出来再连一次、再失败；现在首轮被拒即跳过，并在日志里说清楚。3）内置私钥被拒自动换出厂口令再试一次（只对 App 自带的凭据做，手填的私钥/密码失败如实报错，不拿用户凭据反复试）。4）banner 一通不再立刻写 lastHost，只有真连上才记住地址——之前会把路由器/NAS 当成车机记下来。5）首轮认证失败时顺手判该地址的 6801 是否通，不通就判定不是车机，不浪费后续探测。",
+  "size": 23310082
 }
