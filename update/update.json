@@ -1,9 +1,9 @@
 {
-  "version": "0.9.99",
-  "versionCode": 109,
-  "url": "https://aka.doubaocdn.com/s/rwmWiZdVxE",
-  "mirror": "https://aka.doubaocdn.com/s/rwmWiZdVxE",
-  "sha256": "d838339bba1fce822976d267d629462b5329ddde39125e638a4f269d02b29dbc",
-  "notes": "v0.9.99：CBS 复位修好并搬到保养页（1001 按 12 字节一条校验 + 22 1002 前置确认 + 回读）；SVK 不再以 BTLD 不在清单为由中止开 SSH；暖机助手闪退修复（销毁后向已关线程池提交任务），电池/数据流/变速箱同步加固；UDS 控制台 2E/31/2F 前自动 10 03，无应答给出网关与原因；新增「导出诊断日志」（全域时间线 + 崩溃栈，系统分享导出）。",
-  "size": 23329444
+  "version": "0.9.100",
+  "versionCode": 110,
+  "url": "https://aka.doubaocdn.com/s/6bbuVkFnga",
+  "mirror": "https://aka.doubaocdn.com/s/6bbuVkFnga",
+  "sha256": "1b12e9fc1ea664604c7513f9181536e7a662495ba7c9d9032b4aab2f23c30252",
+  "notes": "v0.9.100：本月到期不再误判为已过期（过期红、本月橙），页头改“可复位”。车辆检查复位实测生效：计数 4→5、可用度 36%→82%、到期 2028/05→2030/05。",
+  "size": 23329699
 }
