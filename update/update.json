@@ -1,9 +1,9 @@
 {
-  "version": "0.9.97",
-  "versionCode": 107,
-  "url": "https://aka.doubaocdn.com/s/xQUM5LjcMb",
-  "mirror": "https://aka.doubaocdn.com/s/xQUM5LjcMb",
-  "sha256": "09dbf61049e6353e93a81a7dce5cade3a566da3e0dc8baece2826a71bc81db16",
-  "notes": "v0.9.97：修 EDrive 助手读不到电压——电池候选按上游 config.battery.v12 重排（OBD 01 42 优先、删掉虚构的 BDC/EME 候选）、单轮 6 秒预算加环形接力、不通候选压 120 秒、失败原因逐条可见（长按看报文）、SOC 加 40AD 主通道、附带读数改多 DID 一次收、诊断链路连续 8 条没着落自动重连。连接代码未动。",
-  "size": 23314880
+  "version": "0.9.98",
+  "versionCode": 108,
+  "url": "https://aka.doubaocdn.com/s/iMW9YruhYe",
+  "mirror": "https://aka.doubaocdn.com/s/iMW9YruhYe",
+  "sha256": "3e008477bf085ef841d50b9c92f9ab7b2b94ddbb8f8518b714ca694c8388728f",
+  "notes": "v0.9.98：保养页增加到期年月（b7/b8 字节，显示如 2027/10）；自动连接只探诊断链路、不再一上来探 SSH；修删运输模式帧（31 01 0F 0C 00）并给写 DID 加写前读核对与 10 03 扩展会话。",
+  "size": 23318081
 }
