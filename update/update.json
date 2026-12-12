@@ -1,9 +1,9 @@
 {
-  "version": "0.9.100",
-  "versionCode": 110,
-  "url": "https://aka.doubaocdn.com/s/6bbuVkFnga",
-  "mirror": "https://aka.doubaocdn.com/s/6bbuVkFnga",
-  "sha256": "1b12e9fc1ea664604c7513f9181536e7a662495ba7c9d9032b4aab2f23c30252",
-  "notes": "v0.9.100：本月到期不再误判为已过期（过期红、本月橙），页头改“可复位”。车辆检查复位实测生效：计数 4→5、可用度 36%→82%、到期 2028/05→2030/05。",
-  "size": 23329699
+  "version": "0.9.101",
+  "versionCode": 111,
+  "url": "https://aka.doubaocdn.com/s/UuTeN4qLMA",
+  "mirror": "https://aka.doubaocdn.com/s/UuTeN4qLMA",
+  "sha256": "c24952002687a6857e5355ef325d4a6107b0fbb31337e3f0130f1b64be5ba269",
+  "notes": "v0.9.101：复位按钮改由各单元的 22 10 02 决定（KOMBI 列了 21/64，机油看 DME），机油与 AU 未确认也给按钮（二次确认写明）；诊断日志可直接上传 GitHub 的 logs/ 目录，token 只存本机。",
+  "size": 23335424
 }
