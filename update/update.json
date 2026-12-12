@@ -1,9 +1,9 @@
 {
-  "version": "0.9.101",
-  "versionCode": 111,
-  "url": "https://aka.doubaocdn.com/s/UuTeN4qLMA",
-  "mirror": "https://aka.doubaocdn.com/s/UuTeN4qLMA",
-  "sha256": "c24952002687a6857e5355ef325d4a6107b0fbb31337e3f0130f1b64be5ba269",
-  "notes": "v0.9.101：复位按钮改由各单元的 22 10 02 决定（KOMBI 列了 21/64，机油看 DME），机油与 AU 未确认也给按钮（二次确认写明）；诊断日志可直接上传 GitHub 的 logs/ 目录，token 只存本机。",
-  "size": 23335424
+  "version": "0.9.102",
+  "versionCode": 112,
+  "url": "https://aka.doubaocdn.com/s/CRnH3GdHKL",
+  "mirror": "https://aka.doubaocdn.com/s/CRnH3GdHKL",
+  "sha256": "51137960cf9cf90f9a4a2f3d5c584e844791f4260d6cce8da449a0853fededc6",
+  "notes": "v0.9.102：SVK 逐条列、集成等级拆出系列与编程年月；控制单元列表加域图标，长按读识别信息（10 0B / F1 90 / F1 01，另加未验证的 10 00 AIF）；新增「例程探测」：只发 31 03 扫 RID，不发 31 01，结果进诊断日志。",
+  "size": 23369308
 }
