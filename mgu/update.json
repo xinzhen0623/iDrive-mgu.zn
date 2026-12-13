@@ -1,9 +1,9 @@
 {
-  "version": "0.9.104",
-  "versionCode": 114,
-  "url": "https://aka.doubaocdn.com/s/vZiv6VDiVU",
-  "mirror": "https://aka.doubaocdn.com/s/vZiv6VDiVU",
-  "sha256": "6fd656eb0d399f97c98f3d102d884194785fda80a0f980b9c7a361ded1a29db2",
-  "notes": "v0.9.104：只修「一个都探测不到」这个死结。实车两张截图证明上一版的快速命中（一次写 32 条 31 03）在这台车的 ENET/HSFZ 网关上被整批吞掉：256 条全「无应答」、被拒 0，而且这条 TCP 随后装死（收尾 10 01 无应答，第二次 10 03 也无应答）。1）彻底废弃批量灌帧，改成一问一答、收到本条结论立刻走（requestOne 早退），单条约 0.05～0.1 秒，256 个 RID 十几秒。2）先做链路体检 3E 00，不通自动重连一次，再决定放不放行扫描——不再在死链上白扫 4096 条。3）新增链路看门狗：连续 20 条无应答即判链路中断，自动重连并从断点续测（最多 2 次），不会再出现「全 256 条无应答却一路跑完」的假结果。4）偶发丢帧补一次 1.4 秒长窗，避免把真实存在的号判死。5）新增「自定义 RID」输入：填候选号（如 F043,0F01）定向验证，比盲扫 4096 个靠谱得多。6）结果逐条打印改成可选（默认只显示命中与进度）。7）导出头补「共问 / 正响应 / 被拒 / 无应答 / 会话不对」，命中明细带原始 71 03 与提取数据。全程只发 31 03，绝不发 31 01。",
-  "size": 23380086
+  "version": "0.9.107",
+  "versionCode": 117,
+  "url": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
+  "mirror": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
+  "sha256": "42780c10cc15eb7174b5b16ec350203880474989ba2f4eda488d26afa38df92e",
+  "notes": "v0.9.107：1）修例程探测「连接失败 NetworkOnMainThreadException」——connect 写在主线程，已改到 IO 并在 Hsfz.connect 加主线程兜底，别的页再写错也不会崩。2）快捷服务引擎重写：收窗 12 秒 + 支持 7F xx 78 pending（以前 250ms 就收手，长例程全被判无应答）；NRC 分帧/地址/会话/权限/车况/未完成/总线；无应答先 3E 00 探活再决定是否回退网关。3）所有操作落盘日志 files/diaglogs，一次运行一份、操作分段；菜单「日志中心」支持待上传队列一键传 GitHub，成功后打标记不重复传。4）CAFD 备份按车架号两级分组。5）ICOM/ENET 自动识别改并发，ICOM 自动试 6801/50160；SVK 补 HWAP/HWFR。6）新增 HU 家族识别与 NBT/EVO SSH 档案入口（CarPlay 卡长按唤起），只读、判不出就说未识别；CarPlay 全屏参数 CARPLAY_FULLSCREEN=aktiv 已核实，但缺 .cafd 偏移表，不做盲写。",
+  "size": 23407077
 }
