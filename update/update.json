@@ -1,9 +1,9 @@
 {
-  "version": "0.9.109",
-  "versionCode": 119,
-  "url": "https://aka.doubaocdn.com/s/fvWfkjk4Qi",
-  "mirror": "https://aka.doubaocdn.com/s/fvWfkjk4Qi",
-  "sha256": "cdbc50b547dc9eca2c897ae001eeee87eea86aea0f14ea88d642b7a14e443764",
-  "notes": "v0.9.109：应用内热更边界落地——快捷服务动作脚本打包成 quick/quick_pack.json，可改帧、顺序、读取判定、参数 ID、风险级别、按钮名，同名覆盖、新标题追加、remove 撤条；快捷服务页顶部「脚本包」支持本地导入/URL 下载/导出/恢复内置，导入前校验，坏包不落盘，异常自动退回内置。故障码库 dtc/dtc_db.pack 支持覆盖层优先。组件更新页扫描目录加 quick/ 与 dtc/。页面与 Kotlin 逻辑仍在 DEX，改界面仍需整包。v0.9.108 六项全部保留。",
-  "size": 23449459
+  "version": "0.9.110",
+  "versionCode": 120,
+  "url": "https://aka.doubaocdn.com/s/l1D1GbSGX8",
+  "mirror": "https://aka.doubaocdn.com/s/l1D1GbSGX8",
+  "sha256": "10547840970d24eb949a59e618f98357f0bfea13640d152174467fe0213b0ccd",
+  "notes": "v0.9.110：小程序页固定一行三格不压窄（修「xDrive 工作室」标题出血压隔壁），故障检测从小程序页去掉（维护页仍有入口），快捷服务改为整行大卡、数据流降为普通格。",
+  "size": 23449513
 }
