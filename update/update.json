@@ -1,9 +1,9 @@
 {
-  "version": "0.9.104",
-  "versionCode": 114,
-  "url": "https://aka.doubaocdn.com/s/vZiv6VDiVU",
-  "mirror": "https://aka.doubaocdn.com/s/vZiv6VDiVU",
-  "sha256": "6fd656eb0d399f97c98f3d102d884194785fda80a0f980b9c7a361ded1a29db2",
-  "notes": "v0.9.104：修「一个都探测不到」。上一版把 32 条 31 03 一次写进同一条 TCP，实车网关整批吞掉并让链路装死（256 条全无应答、被拒 0、10 01 也无应答）。现改为一问一答、收到结论立刻返回（0.05～0.1 秒/条）；扫描前先 3E 00 链路体检，不通先重连；连续 20 条无应答判链路断、自动重连并从断点续测（最多 2 次）；偶发丢帧补 1.4 秒长窗；新增自定义 RID 输入做定向验证；结果逐条打印可选；导出头补「共问/正响应/被拒/无应答/会话不对」与命中明细。仍只发 31 03，不发 31 01。",
-  "size": 23380086
+  "version": "0.9.107",
+  "versionCode": 117,
+  "url": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
+  "mirror": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
+  "sha256": "42780c10cc15eb7174b5b16ec350203880474989ba2f4eda488d26afa38df92e",
+  "notes": "v0.9.107：修例程探测主线程崩溃（NetworkOnMainThreadException），connect 改 IO 并加兜底；快捷服务收窗 12 秒 + 支持 7F xx 78 pending、NRC 分类、无应答先探活；所有操作落盘日志并支持待上传队列一键传 GitHub；CAFD 备份按车架号分组；ICOM/ENET 并发识别、ICOM 自动试 6801/50160；SVK 补 HWAP/HWFR；新增 HU 家族识别与 NBT/EVO SSH 档案（只读，不猜）。",
+  "size": 23407077
 }
