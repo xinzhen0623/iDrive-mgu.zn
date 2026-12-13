@@ -1,0 +1,5 @@
+{
+  "_readme": "组件清单。component 数组里每一项对应一个可在线替换的数据型组件。path 用 assets 里的相对路径（如 apps/dtc_scanner@2.9.7-zh.cn.4.mgu）。url 必须是能直接下载到文件的直链；sha256 建议必填，不符则不落盘。version 只用于显示和比较新旧。",
+  "updated": "2026-12-13",
+  "components": []
+}
