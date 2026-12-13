@@ -1,9 +1,9 @@
 {
-  "version": "0.9.111",
-  "versionCode": 121,
-  "url": "https://aka.doubaocdn.com/s/ZPSiY5iCKQ",
-  "mirror": "https://aka.doubaocdn.com/s/ZPSiY5iCKQ",
-  "sha256": "960637becfe7ca07b3618131956a940f6afdda1956373f4a333a2fdd23499303",
-  "notes": "v0.9.111：保养每一项都能复位（车机未列的项二次确认后强发，被拒看 NRC）；新增后台预下载（包落 filesDir，sha256 校验，重启不丢，点安装不重下）+ 启动静默检查自动预下载；新增「更新与功能」页：版本与预下载状态、这一版改了什么（notes 拆条）、这版软件里有什么（功能清单）。",
-  "size": 23465043
+  "version": "0.9.112",
+  "versionCode": 122,
+  "url": "https://aka.doubaocdn.com/s/AkmlWapBXZ",
+  "mirror": "https://aka.doubaocdn.com/s/AkmlWapBXZ",
+  "sha256": "e2dce28ef91a27c934088207314adc3b546a359ef6fc5d88186a867545db7be7",
+  "notes": "v0.9.112：保养复位改成写到期日——记录 b7 低4位=到期月、b8 低5位=到期年(+2000)；复位先选 2/1/3 年或原厂帧，写 data[8]/data[9]，回读 22 1001 比对车机实际日期，不一致就明说它没采纳、建议原厂帧，不假装成功。",
+  "size": 23466183
 }
