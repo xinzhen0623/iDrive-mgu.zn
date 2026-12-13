@@ -1,9 +1,9 @@
 {
-  "version": "0.9.108",
-  "versionCode": 118,
-  "url": "https://aka.doubaocdn.com/s/dz6WLeJXBG",
-  "mirror": "https://aka.doubaocdn.com/s/dz6WLeJXBG",
-  "sha256": "4f1b98e7912ec771381e8a5700a9fbb83fd49a6a67154eafef1b78b37a45f971",
-  "notes": "v0.9.108：新增组件更新页（换数据不换代码，可换 .mgu 小应用/CarPlay js/部署脚本，sha256 校验+可恢复内置）；维护页服务功能置顶；修连接页 SVK/集成等级不显示（诊断链路确认后后台补读并按刷新按钮可重读）；小程序去掉 G 值仪表；例程探测修空负载越界与切会话不校验（先地址自检再确认 50 03，收窗 900ms）；快捷服务氛围灯改「部分完成」结算+31 02 收尾+回读故障码；保养 CBS 复位先 10 03 进扩展会话、8 秒 pending 宽限、回读 1001/1002。",
-  "size": 24035266
+  "version": "0.9.109",
+  "versionCode": 119,
+  "url": "https://aka.doubaocdn.com/s/fvWfkjk4Qi",
+  "mirror": "https://aka.doubaocdn.com/s/fvWfkjk4Qi",
+  "sha256": "cdbc50b547dc9eca2c897ae001eeee87eea86aea0f14ea88d642b7a14e443764",
+  "notes": "v0.9.109：应用内热更边界落地——快捷服务动作脚本打包成 quick/quick_pack.json，可改帧、顺序、读取判定、参数 ID、风险级别、按钮名，同名覆盖、新标题追加、remove 撤条；快捷服务页顶部「脚本包」支持本地导入/URL 下载/导出/恢复内置，导入前校验，坏包不落盘，异常自动退回内置。故障码库 dtc/dtc_db.pack 支持覆盖层优先。组件更新页扫描目录加 quick/ 与 dtc/。页面与 Kotlin 逻辑仍在 DEX，改界面仍需整包。v0.9.108 六项全部保留。",
+  "size": 23449459
 }
