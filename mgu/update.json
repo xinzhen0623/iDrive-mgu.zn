@@ -1,9 +1,9 @@
 {
-  "version": "0.9.113",
-  "versionCode": 123,
-  "url": "https://aka.doubaocdn.com/s/1ATwArqH4h",
-  "mirror": "https://aka.doubaocdn.com/s/1ATwArqH4h",
-  "sha256": "4bb6e230b3e5e73eb34ae07f31b1fb45e818ae62ec03e6b46518f9e878386385",
-  "notes": "v0.9.113 修 v0.9.112 把复位写坏的问题：1）复位代码整体退回 0.9.111 的行为（原厂帧 2E 10 01 01 <id> 64 1F 80 00 0F FF 0F 3F FF 00，制动液/车辆检查等复位恢复可用）。2）到期日只对「法定尾气检查 AU 0x21」写：点 AU 复位时多问推到 2 年/1 年/3 年，或只用原厂帧，写完回读 22 1001 显示车机实际到期日并比对，不一致就明说它没采纳。3）新增「误复位恢复」：每次复位写之前自动把该项原 12 字节备份（按诊断地址分开存），页面按钮可列出备份（项目+备份到期日+时间）并把到期日写回原值，回读比对；明确说明服务计数与可用度由仪表维护、恢复不了。",
-  "size": 23471990
+  "version": "0.9.114",
+  "versionCode": 124,
+  "url": "https://aka.doubaocdn.com/s/EL8nF3ign2",
+  "mirror": "https://aka.doubaocdn.com/s/EL8nF3ign2",
+  "sha256": "4d62d4a2e7f471be2a1765175a544c0d45127463c0cc9316f11dd3f0e1c834f5",
+  "notes": "v0.9.114 给诊断链路加 HSFZ over UDP（ICOM 50160）。1）依据 BimmerUtility 实车抓包：它连 ICOM 时 TCP 50160 连续三次返回 -1，之后全部 sendto —— 这条盒子只开 UDP，而本 App 之前一律 TCP，所以 ICOM 实车基本连不上。现 ICOM 且未开 DoIP 时默认走 UDP 50160，帧格式与 TCP 相同，回显帧跳过、头部与载荷拆包已重组；ENET/蓝牙仍 TCP，不受影响。适配器设置新增「UDP 50160」开关（默认开，关掉回到端口框的 TCP）。2）快捷服务新增两条实车抓包例程：AC51 @BDC 0x40（31 01 AC 51 03，实车回 71 01 AC 51）、AC57 @E40（31 01 AC 57 01，回 71 01 AC 57 01），用途未公开只发 31 01、参数原样。3）修「BDC 氛围灯寻址」最后报 7F 2E 13：旧版写 DA5E/E3D1 带 6 字节，实车抓包是 4 字节 00 01 64 FE，本版按 4 字节发。",
+  "size": 23476797
 }
