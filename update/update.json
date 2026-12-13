@@ -1,9 +1,9 @@
 {
-  "version": "0.9.113",
-  "versionCode": 123,
-  "url": "https://aka.doubaocdn.com/s/1ATwArqH4h",
-  "mirror": "https://aka.doubaocdn.com/s/1ATwArqH4h",
-  "sha256": "4bb6e230b3e5e73eb34ae07f31b1fb45e818ae62ec03e6b46518f9e878386385",
-  "notes": "v0.9.113：复位退回 0.9.111（原厂帧，制动液/车辆检查等恢复可用）；到期日只对 AU 0x21 写（可选 2/1/3 年或原厂帧，写完回读比对）；新增误复位恢复（复位前自动备份 12 字节，可按备份把到期日写回，按诊断地址分车存）。",
-  "size": 23471990
+  "version": "0.9.114",
+  "versionCode": 124,
+  "url": "https://aka.doubaocdn.com/s/EL8nF3ign2",
+  "mirror": "https://aka.doubaocdn.com/s/EL8nF3ign2",
+  "sha256": "4d62d4a2e7f471be2a1765175a544c0d45127463c0cc9316f11dd3f0e1c834f5",
+  "notes": "v0.9.114：ICOM 新增 HSFZ over UDP 50160（抓包证明盒子只开 UDP，之前 TCP 一律 -1），适配器设置加「UDP 50160」开关（默认开）；快捷服务加 AC51@BDC / AC57@E40 两条实车有肯定响应的例程；修氛围灯 DA5E/E3D1 载荷 6→4 字节（旧版被回 7F 2E 13）。ENET/蓝牙不受影响。",
+  "size": 23476797
 }
