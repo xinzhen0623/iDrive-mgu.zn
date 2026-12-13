@@ -1,9 +1,9 @@
 {
-  "version": "0.9.107",
-  "versionCode": 117,
-  "url": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
-  "mirror": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
-  "sha256": "42780c10cc15eb7174b5b16ec350203880474989ba2f4eda488d26afa38df92e",
-  "notes": "v0.9.107：修例程探测主线程崩溃（NetworkOnMainThreadException），connect 改 IO 并加兜底；快捷服务收窗 12 秒 + 支持 7F xx 78 pending、NRC 分类、无应答先探活；所有操作落盘日志并支持待上传队列一键传 GitHub；CAFD 备份按车架号分组；ICOM/ENET 并发识别、ICOM 自动试 6801/50160；SVK 补 HWAP/HWFR；新增 HU 家族识别与 NBT/EVO SSH 档案（只读，不猜）。",
-  "size": 23407077
+  "version": "0.9.108",
+  "versionCode": 118,
+  "url": "https://aka.doubaocdn.com/s/dz6WLeJXBG",
+  "mirror": "https://aka.doubaocdn.com/s/dz6WLeJXBG",
+  "sha256": "4f1b98e7912ec771381e8a5700a9fbb83fd49a6a67154eafef1b78b37a45f971",
+  "notes": "v0.9.108：新增组件更新页（换数据不换代码，可换 .mgu 小应用/CarPlay js/部署脚本，sha256 校验+可恢复内置）；维护页服务功能置顶；修连接页 SVK/集成等级不显示（诊断链路确认后后台补读并按刷新按钮可重读）；小程序去掉 G 值仪表；例程探测修空负载越界与切会话不校验（先地址自检再确认 50 03，收窗 900ms）；快捷服务氛围灯改「部分完成」结算+31 02 收尾+回读故障码；保养 CBS 复位先 10 03 进扩展会话、8 秒 pending 宽限、回读 1001/1002。",
+  "size": 24035266
 }
