@@ -1,9 +1,9 @@
 {
-  "version": "0.9.107",
-  "versionCode": 117,
-  "url": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
-  "mirror": "https://aka.doubaocdn.com/s/iDqzLQLQ4U",
-  "sha256": "42780c10cc15eb7174b5b16ec350203880474989ba2f4eda488d26afa38df92e",
-  "notes": "v0.9.107：1）修例程探测「连接失败 NetworkOnMainThreadException」——connect 写在主线程，已改到 IO 并在 Hsfz.connect 加主线程兜底，别的页再写错也不会崩。2）快捷服务引擎重写：收窗 12 秒 + 支持 7F xx 78 pending（以前 250ms 就收手，长例程全被判无应答）；NRC 分帧/地址/会话/权限/车况/未完成/总线；无应答先 3E 00 探活再决定是否回退网关。3）所有操作落盘日志 files/diaglogs，一次运行一份、操作分段；菜单「日志中心」支持待上传队列一键传 GitHub，成功后打标记不重复传。4）CAFD 备份按车架号两级分组。5）ICOM/ENET 自动识别改并发，ICOM 自动试 6801/50160；SVK 补 HWAP/HWFR。6）新增 HU 家族识别与 NBT/EVO SSH 档案入口（CarPlay 卡长按唤起），只读、判不出就说未识别；CarPlay 全屏参数 CARPLAY_FULLSCREEN=aktiv 已核实，但缺 .cafd 偏移表，不做盲写。",
-  "size": 23407077
+  "version": "0.9.108",
+  "versionCode": 118,
+  "url": "https://aka.doubaocdn.com/s/dz6WLeJXBG",
+  "mirror": "https://aka.doubaocdn.com/s/dz6WLeJXBG",
+  "sha256": "4f1b98e7912ec771381e8a5700a9fbb83fd49a6a67154eafef1b78b37a45f971",
+  "notes": "v0.9.108 六项：1）新增「组件更新」页（应用页顶部）：换数据不换代码——可替换 apps/<名字>.mgu 小应用包、CarPlay 的 js/service/配置、deploy 部署脚本；覆盖层 filesDir/components，sha256 校验后才落盘，支持在线清单批量/单条、按 URL 替换、本地导入、恢复内置。App 页面与 UDS 引擎仍在 APK 内，只能整包升级。2）维护页「服务功能」卡置顶，故障检测第二、备份第三。3）修连接页 SVK/集成等级永远「—」：原来读车辆信息的函数只被已撤掉的「自动检测」调用，现在诊断链路一确认就后台补读 22 F1 90/22 F1 01/22 10 0B，车辆信息卡标题右侧加「刷新」按钮；读不到仍留空不猜。4）小程序页去掉 G 值仪表；例程探测修两处——空负载解析不再抛数组越界打断整轮，切会话改为先地址自检(22 F1 01)再确认真的进了 50 03，收窗 600→900ms、补窗 1400→2000ms。5）快捷服务 BDC 氛围灯「能用但最后报错」判定为代码问题：DID 长度不符不再 break 整条（只跳过该步），新增「部分完成」结算（已生效 N 步+卡在哪步），执行完对启过的例程补发 31 02 收尾并回读 19 02 0C 报故障码条数，提示 14 FF FF FF 清除。6）保养助手 CBS 复位：写 2E 前先 10 03 进扩展会话（以前没切，默认会话必被拒还当成车不让复位），2E 用 8 秒 pending 宽限，复位后同时回读 22 1001 与 22 1002（1002 里消失=车已确认），按钮文案带项目名并写清风险。",
+  "size": 24035266
 }
