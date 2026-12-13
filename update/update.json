@@ -1,9 +1,9 @@
 {
-  "version": "0.9.112",
-  "versionCode": 122,
-  "url": "https://aka.doubaocdn.com/s/AkmlWapBXZ",
-  "mirror": "https://aka.doubaocdn.com/s/AkmlWapBXZ",
-  "sha256": "e2dce28ef91a27c934088207314adc3b546a359ef6fc5d88186a867545db7be7",
-  "notes": "v0.9.112：保养复位改成写到期日——记录 b7 低4位=到期月、b8 低5位=到期年(+2000)；复位先选 2/1/3 年或原厂帧，写 data[8]/data[9]，回读 22 1001 比对车机实际日期，不一致就明说它没采纳、建议原厂帧，不假装成功。",
-  "size": 23466183
+  "version": "0.9.113",
+  "versionCode": 123,
+  "url": "https://aka.doubaocdn.com/s/1ATwArqH4h",
+  "mirror": "https://aka.doubaocdn.com/s/1ATwArqH4h",
+  "sha256": "4bb6e230b3e5e73eb34ae07f31b1fb45e818ae62ec03e6b46518f9e878386385",
+  "notes": "v0.9.113：复位退回 0.9.111（原厂帧，制动液/车辆检查等恢复可用）；到期日只对 AU 0x21 写（可选 2/1/3 年或原厂帧，写完回读比对）；新增误复位恢复（复位前自动备份 12 字节，可按备份把到期日写回，按诊断地址分车存）。",
+  "size": 23471990
 }
