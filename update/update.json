@@ -1,9 +1,9 @@
 {
-  "version": "0.9.110",
-  "versionCode": 120,
-  "url": "https://aka.doubaocdn.com/s/l1D1GbSGX8",
-  "mirror": "https://aka.doubaocdn.com/s/l1D1GbSGX8",
-  "sha256": "10547840970d24eb949a59e618f98357f0bfea13640d152174467fe0213b0ccd",
-  "notes": "v0.9.110：小程序页固定一行三格不压窄（修「xDrive 工作室」标题出血压隔壁），故障检测从小程序页去掉（维护页仍有入口），快捷服务改为整行大卡、数据流降为普通格。",
-  "size": 23449513
+  "version": "0.9.111",
+  "versionCode": 121,
+  "url": "https://aka.doubaocdn.com/s/ZPSiY5iCKQ",
+  "mirror": "https://aka.doubaocdn.com/s/ZPSiY5iCKQ",
+  "sha256": "960637becfe7ca07b3618131956a940f6afdda1956373f4a333a2fdd23499303",
+  "notes": "v0.9.111：保养每一项都能复位（车机未列的项二次确认后强发，被拒看 NRC）；新增后台预下载（包落 filesDir，sha256 校验，重启不丢，点安装不重下）+ 启动静默检查自动预下载；新增「更新与功能」页：版本与预下载状态、这一版改了什么（notes 拆条）、这版软件里有什么（功能清单）。",
+  "size": 23465043
 }
