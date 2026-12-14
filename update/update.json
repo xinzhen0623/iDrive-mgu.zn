@@ -1,9 +1,9 @@
 {
-  "version": "0.9.115",
-  "versionCode": 125,
-  "url": "https://aka.doubaocdn.com/s/yyrU3Og3nj",
-  "mirror": "https://aka.doubaocdn.com/s/yyrU3Og3nj",
-  "sha256": "9ec8b247049ee4ab1ff38103124a17fb0593d5ebefea598dc18bb0076edabcce",
-  "notes": "v0.9.115：修 CBS 保养复位。1）弹窗文字错乱（“0x%02X…”“目标单元 0x21 96”）已修。2）尾气 AU 复位改回原厂帧、不改日期字节 —— 车机端 main.js 明确写日期与里程由仪表自己算，改它会让整帧被判非法而回 NRC，这就是之前点了没反应的原因；复位后仪表按本车 AU 周期（一般 24 个月）自排日期，App 回读并显示。3）保养页读一次即列出各单元 22 1002 允许复位的项，对话框打印原始三元组便于对 NRC。注意：车机端可复位项硬编码为 {制动液 0x03, 车辆检查 0x64}，AU 不在其中，若 KOMBI 的 1002 未列 0x21，硬写会被拒，属车端策略。",
-  "size": 23478082
+  "version": "0.9.116",
+  "versionCode": 126,
+  "url": "https://aka.doubaocdn.com/s/QjdrT5v0WO",
+  "mirror": "https://aka.doubaocdn.com/s/QjdrT5v0WO",
+  "sha256": "ef0899de6ad279878bb6c7ec3b72c0b650217a5bef4adb9d2b9ab199c53ed25d",
+  "notes": "v0.9.116 测试版：自动连接后照 BimmerUtility 抓包原样跑 9 步识别（0x10 22 F1 50 / 22 F1 90 读 VIN / 22 3F 06 → 0x40 22 F1 50 / 31 01 AC 51 03 → 0x10 22 10 08 → 0x60/0x63/0x72 22 10 08），报文一字未改、物理寻址。第 1 步 12 秒长窗并重发一次（抓包 10 秒才有回音）。VIN 读到就填，读不到只写原文不猜。适配器设置新增「自动识别」「识别发 AC51」两个开关。",
+  "size": 24211465
 }
