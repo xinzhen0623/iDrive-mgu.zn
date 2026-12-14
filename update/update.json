@@ -1,9 +1,9 @@
 {
-  "version": "0.9.116",
-  "versionCode": 126,
-  "url": "https://aka.doubaocdn.com/s/QjdrT5v0WO",
-  "mirror": "https://aka.doubaocdn.com/s/QjdrT5v0WO",
-  "sha256": "ef0899de6ad279878bb6c7ec3b72c0b650217a5bef4adb9d2b9ab199c53ed25d",
-  "notes": "v0.9.116 测试版：自动连接后照 BimmerUtility 抓包原样跑 9 步识别（0x10 22 F1 50 / 22 F1 90 读 VIN / 22 3F 06 → 0x40 22 F1 50 / 31 01 AC 51 03 → 0x10 22 10 08 → 0x60/0x63/0x72 22 10 08），报文一字未改、物理寻址。第 1 步 12 秒长窗并重发一次（抓包 10 秒才有回音）。VIN 读到就填，读不到只写原文不猜。适配器设置新增「自动识别」「识别发 AC51」两个开关。",
-  "size": 24211465
+  "version": "0.9.117",
+  "versionCode": 127,
+  "url": "https://aka.doubaocdn.com/s/CutQkMUHfd",
+  "mirror": "https://aka.doubaocdn.com/s/CutQkMUHfd",
+  "sha256": "392c0457f30d0cb7ccdeaf3c3180fb8ffc3106bcdc5916db7d15686b6889559a",
+  "notes": "v0.9.117：自动连接第一步改成发开启帧 02 FD F0 80 00 00 00 00 02 01 00 → UDP 6811，连发 3 次（6811 回执 81ms、6801 无回执、连发 3 次 243ms）。回执即证明该 IP 上坐着盒子；点名且 6801 已开的地址先就地验证，通了直接短路，省掉广播窗口和扫段；诊断连接建立后再补发一次叫醒网关，解决第一条 22 F1 50 等 10 秒才回的问题。同时去掉“测试版”与“实验项”字样。CBS 复位未动。",
+  "size": 23538009
 }
