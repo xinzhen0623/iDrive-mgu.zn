@@ -1,9 +1,9 @@
 {
-  "version": "0.9.114",
-  "versionCode": 124,
-  "url": "https://aka.doubaocdn.com/s/EL8nF3ign2",
-  "mirror": "https://aka.doubaocdn.com/s/EL8nF3ign2",
-  "sha256": "4d62d4a2e7f471be2a1765175a544c0d45127463c0cc9316f11dd3f0e1c834f5",
-  "notes": "v0.9.114：ICOM 新增 HSFZ over UDP 50160（抓包证明盒子只开 UDP，之前 TCP 一律 -1），适配器设置加「UDP 50160」开关（默认开）；快捷服务加 AC51@BDC / AC57@E40 两条实车有肯定响应的例程；修氛围灯 DA5E/E3D1 载荷 6→4 字节（旧版被回 7F 2E 13）。ENET/蓝牙不受影响。",
-  "size": 23476797
+  "version": "0.9.115",
+  "versionCode": 125,
+  "url": "https://aka.doubaocdn.com/s/yyrU3Og3nj",
+  "mirror": "https://aka.doubaocdn.com/s/yyrU3Og3nj",
+  "sha256": "9ec8b247049ee4ab1ff38103124a17fb0593d5ebefea598dc18bb0076edabcce",
+  "notes": "v0.9.115：修 CBS 保养复位。1）弹窗文字错乱（“0x%02X…”“目标单元 0x21 96”）已修。2）尾气 AU 复位改回原厂帧、不改日期字节 —— 车机端 main.js 明确写日期与里程由仪表自己算，改它会让整帧被判非法而回 NRC，这就是之前点了没反应的原因；复位后仪表按本车 AU 周期（一般 24 个月）自排日期，App 回读并显示。3）保养页读一次即列出各单元 22 1002 允许复位的项，对话框打印原始三元组便于对 NRC。注意：车机端可复位项硬编码为 {制动液 0x03, 车辆检查 0x64}，AU 不在其中，若 KOMBI 的 1002 未列 0x21，硬写会被拒，属车端策略。",
+  "size": 23478082
 }
