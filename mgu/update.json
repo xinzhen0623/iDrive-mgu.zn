@@ -1,9 +1,9 @@
 {
-  "version": "0.9.119",
-  "versionCode": 129,
-  "url": "https://aka.doubaocdn.com/s/zgMnYxJreu",
-  "mirror": "https://aka.doubaocdn.com/s/zgMnYxJreu",
-  "sha256": "d984146eb572e94d95a247d5f11813604bd2bb71a17dcb60207bf2145a1cbf3d",
-  "notes": "v0.9.119：修手机端检查更新失败。上一版把本文件写成了坏 JSON（notes 里多了一对转义引号，字符串提前闭合），raw 和 ghfast 都回这份坏文件，jsDelivr 又在发旧缓存，App 读到的最好结果是已是最新。这一版：①清单校验失败不放弃，同仓库 update/update.json 也进候选链（CDN 缓存按路径算，多一条就多一次机会）；②检查更新日志逐条写出每个候选举失败的原因。功能同 v0.9.118：去掉测试版 9 步识别、开启帧 10 字节、连接提速。",
-  "size": 23484400
+  "version": "0.9.120",
+  "versionCode": 130,
+  "url": "https://aka.doubaocdn.com/s/cehx4jJsRu",
+  "mirror": "https://aka.doubaocdn.com/s/cehx4jJsRu",
+  "sha256": "761b20b52ced8a54b51974ca932f6c009a778e1ee5bd36c372c5ee3d7d39cfda",
+  "notes": "v0.9.120：①控制单元扫描补全——探活在线但默认会话静默不报码的单元也纳入扩展会话(10 03)重读，DME/BDC/DSC 这类要扩展会话才报码的不再整轮漏掉；②更新与关于合并为一个「关于/版本/更新」入口，页面集中显示版本、检查更新、预下载安装、功能清单与关于说明；③日志上传改为勾选可选，勾哪些传哪些，默认不主动上传，失败把 GitHub 完整响应写进日志；④打开 App 自动检查更新并后台预下载新版。",
+  "size": 23483751
 }
