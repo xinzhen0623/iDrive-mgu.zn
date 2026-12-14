@@ -1,9 +1,9 @@
 {
-  "version": "0.9.117",
-  "versionCode": 127,
-  "url": "https://aka.doubaocdn.com/s/CutQkMUHfd",
-  "mirror": "https://aka.doubaocdn.com/s/CutQkMUHfd",
-  "sha256": "392c0457f30d0cb7ccdeaf3c3180fb8ffc3106bcdc5916db7d15686b6889559a",
-  "notes": "v0.9.117：自动连接第一步改成发开启帧 02 FD F0 80 00 00 00 00 02 01 00 → UDP 6811，连发 3 次（6811 回执 81ms、6801 无回执、连发 3 次 243ms）。回执即证明该 IP 上坐着盒子；点名且 6801 已开的地址先就地验证，通了直接短路，省掉广播窗口和扫段；诊断连接建立后再补发一次叫醒网关，解决第一条 22 F1 50 等 10 秒才回的问题。同时去掉“测试版”与“实验项”字样。CBS 复位未动。",
-  "size": 23538009
+  "version": "0.9.118",
+  "versionCode": 128,
+  "url": "https://aka.doubaocdn.com/s/53DloVAMkL",
+  "mirror": "https://aka.doubaocdn.com/s/53DloVAMkL",
+  "sha256": "77046eda84339cc89c0463c8d14c5b1fc0e015a7e6fb7c5382d907554a2eb30c",
+  "notes": "v0.9.118：①删除测试版的 BimmerUtility 9 步识别（Identify.kt、identify 参数、两个开关全删），那套每连一次车多花 20 秒以上；②开启帧改正为 10 字节 02 FD F0 80 00 00 00 02 01 00 → UDP 6811 连发 3 次（上版多一个 00 是错的）；③提速：开启帧全目标回齐即收工、探活换 1200/300 快档、命中即短路跳过广播与扫段，常见情况 1 秒内连上。",
+  "size": 23483988
 }
