@@ -1,9 +1,9 @@
 {
-  "version": "0.9.122",
-  "versionCode": 132,
-  "url": "https://aka.doubaocdn.com/s/jc0QmBwUo1",
-  "mirror": "https://aka.doubaocdn.com/s/jc0QmBwUo1",
-  "sha256": "f586a5e191cd9150027d2854117806d31edcce085dc8ebb4c4abb9cfdd3b8b5e",
-  "notes": "v0.9.122：①修「日志中心没有上传按钮」——原来那条弹窗把说明文字和选项列表塞在同一个 AlertDialog 里，部分机型只渲染说明、把列表吞掉，界面上只剩一个「关闭」，看着就是没入口；现在改成独立布局，四个入口都是实体按钮（上传到 GitHub / 分享到本机 / 日志文件列表 / 内存时间线），日志框右上角另外加了一个「上传」快捷按钮；勾选列表的「全选」也真正会把勾画上。②维护页「服务功能」把打开钥匙 / 删运输模式 / 重启主机三个按钮去掉括号里的长注解（打开钥匙（KL15）→打开钥匙、删运输模式（全车）→删运输模式），并由竖排改成一行并排显示，省出一屏高度。",
-  "size": 23488016
+  "version": "0.9.123",
+  "versionCode": 133,
+  "url": "https://aka.doubaocdn.com/s/ln1er96D48",
+  "mirror": "https://aka.doubaocdn.com/s/ln1er96D48",
+  "sha256": "753afd76e406d590958db2d340559636d93e31f8bd37c351a98c971f3e818bc4",
+  "notes": "v0.9.123：①故障检测按钮并入「服务功能」第一行，与打开钥匙 / 删运输模式 / 重启主机并排，单独的故障检测卡片去掉；②日志文件列表改成勾选多选，支持一键批量删除（带二次确认、可全选）；③上传 GitHub 弹窗把三个栏目的填法标注清楚——Token 选 repo、仓库填 owner/repo（不贴网页链接）、API 地址一般留空走官方 api.github.com，只有代理/自建中转才填域名；移动网打不开 GitHub 时填什么都传不上。",
+  "size": 23488648
 }
