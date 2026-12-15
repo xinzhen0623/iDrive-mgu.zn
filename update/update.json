@@ -1,9 +1,9 @@
 {
-  "version": "0.9.120",
-  "versionCode": 130,
-  "url": "https://aka.doubaocdn.com/s/cehx4jJsRu",
-  "mirror": "https://aka.doubaocdn.com/s/cehx4jJsRu",
-  "sha256": "761b20b52ced8a54b51974ca932f6c009a778e1ee5bd36c372c5ee3d7d39cfda",
-  "notes": "v0.9.120：①控制单元扫描补全——探活在线但默认会话静默不报码的单元也纳入扩展会话(10 03)重读，DME/BDC/DSC 这类要扩展会话才报码的不再整轮漏掉；②更新与关于合并为一个「关于/版本/更新」入口，页面集中显示版本、检查更新、预下载安装、功能清单与关于说明；③日志上传改为勾选可选，勾哪些传哪些，默认不主动上传，失败把 GitHub 完整响应写进日志；④打开 App 自动检查更新并后台预下载新版。",
-  "size": 23483751
+  "version": "0.9.121",
+  "versionCode": 131,
+  "url": "https://aka.doubaocdn.com/s/rEBhanyLVe",
+  "mirror": "https://aka.doubaocdn.com/s/rEBhanyLVe",
+  "sha256": "2d3daeecaa56f5eebc87dcd568f24577bff202f9d6b867eb4451f5a107885cf0",
+  "notes": "v0.9.121：①自动连接提速——压缩诊断探测收窗（PROBE_FAST 1.2s→0.8s、安静期 300→200ms），路由器误回开启帧的地址不再各等满长窗；169.254 / 255.255.255.255 这类本机无路由的兜底地址，发送失败合并成一条汇总，不再逐条刷日志。②诊断日志上传——上传前先做 DNS 连通性探测，解析不到 GitHub 直接提示改用本机分享，不再 PUT 白等十几秒；API 地址可在上传设置里填代理/自建域名。③更新改为手动触发——打开 App 不再自动发更新请求，进更新页点「检查更新」才连清单；预下载完成后「安装」按钮才点亮为实色可点，未就绪保持禁用灰态。",
+  "size": 23485063
 }
