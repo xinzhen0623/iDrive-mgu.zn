@@ -1,9 +1,9 @@
 {
-  "version": "0.9.123",
-  "versionCode": 133,
-  "url": "https://aka.doubaocdn.com/s/ln1er96D48",
-  "mirror": "https://aka.doubaocdn.com/s/ln1er96D48",
-  "sha256": "753afd76e406d590958db2d340559636d93e31f8bd37c351a98c971f3e818bc4",
-  "notes": "v0.9.123：①故障检测按钮并入「服务功能」第一行，与打开钥匙 / 删运输模式 / 重启主机并排，单独的故障检测卡片去掉；②日志文件列表改成勾选多选，支持一键批量删除（带二次确认、可全选）；③上传 GitHub 弹窗把三个栏目的填法标注清楚——Token 选 repo、仓库填 owner/repo（不贴网页链接）、API 地址一般留空走官方 api.github.com，只有代理/自建中转才填域名；移动网打不开 GitHub 时填什么都传不上。",
-  "size": 23488648
+  "version": "0.9.124",
+  "versionCode": 134,
+  "url": "https://aka.doubaocdn.com/s/0TVVkt5SVH",
+  "mirror": "https://aka.doubaocdn.com/s/0TVVkt5SVH",
+  "sha256": "d79b0ba647fa2133382cb71447435a217a204ff424c89062b5226f8e5729f6fc",
+  "notes": "v0.9.124：①修诊断链路断开后的刷屏与自愈——断链后退避重连（1s→2s→4s→8s封顶），冷却期内请求快速返回，日志1秒最多一条，连续8条没着落的重建也带冷却；网关被自动连接换掉时各页MiniLink按新地址重建；②自动连接新增子单元转发校验（DME 12 01 42有应答才算真网关），不再选到只答网关自己DID的车机IP，并会回退复验广播带VIN的网关；③自动清掉失效的持久化本机地址。快捷服务被拒帧（DA5E/F77F/31 30）未改，等本车参考报文。",
+  "size": 23492312
 }
