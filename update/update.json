@@ -1,9 +1,9 @@
 {
-  "version": "0.9.124",
-  "versionCode": 134,
-  "url": "https://aka.doubaocdn.com/s/0TVVkt5SVH",
-  "mirror": "https://aka.doubaocdn.com/s/0TVVkt5SVH",
-  "sha256": "d79b0ba647fa2133382cb71447435a217a204ff424c89062b5226f8e5729f6fc",
-  "notes": "v0.9.124：①修诊断链路断开后的刷屏与自愈——断链后退避重连（1s→2s→4s→8s封顶），冷却期内请求快速返回，日志1秒最多一条，连续8条没着落的重建也带冷却；网关被自动连接换掉时各页MiniLink按新地址重建；②自动连接新增子单元转发校验（DME 12 01 42有应答才算真网关），不再选到只答网关自己DID的车机IP，并会回退复验广播带VIN的网关；③自动清掉失效的持久化本机地址。快捷服务被拒帧（DA5E/F77F/31 30）未改，等本车参考报文。",
-  "size": 23492312
+  "version": "0.9.125",
+  "versionCode": 135,
+  "url": "https://aka.doubaocdn.com/s/OniZIJDmYN",
+  "mirror": "https://aka.doubaocdn.com/s/OniZIJDmYN",
+  "sha256": "669551130c52680b9149d96565e0c5733d3b0b7c859e79aff5310b8f0ceeebc8",
+  "notes": "v0.9.125：①修故障码精确查表被跳过的bug——英文原文库没有描述的码，也先按码查官方中文表，不再直接显示「未收录」；②按实车ISTA+ 4.39.20（5'G38 530Li）补/对齐5条故障码：21A02D 燃烧控制：怠速不均匀；8029C7 SMFA，锁止保护：座椅向前纵向调整过程中不灵活或锁止；802BC7 SMBF，锁止保护：同上；8044D6 LIN总线系统上的车内灯光源：自动地址分配错误；D90C1C LIN主控单元FI-LIN：无通信；③空气悬架页两个等级DID（0xDC11/0xD8EC）都被私有拒绝码0x0C拒时，提示改为通常未装空气悬架。等级DID报文定义未改，需SGBD资料或实车跑通的抓包核对。",
+  "size": 23492700
 }
