@@ -1,9 +1,9 @@
 {
   "version": "0.9.125",
   "versionCode": 135,
-  "url": "https://aka.doubaocdn.com/s/OniZIJDmYN",
-  "mirror": "https://aka.doubaocdn.com/s/OniZIJDmYN",
-  "sha256": "669551130c52680b9149d96565e0c5733d3b0b7c859e79aff5310b8f0ceeebc8",
+  "url": "https://aka.doubaocdn.com/s/PCCRUpv4QN",
+  "mirror": "https://aka.doubaocdn.com/s/PCCRUpv4QN",
+  "sha256": "1068052bb4f68c976538930e6756083f79007c7fea42e093b24d7e08675c4aad",
   "notes": "v0.9.125：①修故障码精确查表被跳过的bug——英文原文库没有描述的码，也先按码查官方中文表，不再直接显示「未收录」；②按实车ISTA+ 4.39.20（5'G38 530Li）补/对齐5条故障码：21A02D 燃烧控制：怠速不均匀；8029C7 SMFA，锁止保护：座椅向前纵向调整过程中不灵活或锁止；802BC7 SMBF，锁止保护：同上；8044D6 LIN总线系统上的车内灯光源：自动地址分配错误；D90C1C LIN主控单元FI-LIN：无通信；③空气悬架页两个等级DID（0xDC11/0xD8EC）都被私有拒绝码0x0C拒时，提示改为通常未装空气悬架。等级DID报文定义未改，需SGBD资料或实车跑通的抓包核对。",
-  "size": 23492700
+  "size": 23594185
 }
