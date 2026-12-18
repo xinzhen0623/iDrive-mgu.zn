@@ -1,9 +1,9 @@
 {
-  "version": "0.9.126",
-  "versionCode": 136,
-  "url": "https://aka.doubaocdn.com/s/C19HViP7F2",
-  "mirror": "https://aka.doubaocdn.com/s/C19HViP7F2",
-  "sha256": "1ace9a21f1a49b9a707c24a452c0b86c759fa8fe9463102b1d82cdcb4620c75e",
-  "notes": "v0.9.126：快捷服务新增「车窗升降机极限位置学习（标准化）」按钮——31 01 F0 27 06 触发极限位置学习，31 03 F0 27 轮询结果码（自动再连查3次、间隔1秒，应答进流水反馈）；目标单元截图未标出，卡片带地址框可改（默认0x05车门模块CDM，无应答换0x3C副车门）。例程F027归属与参数06含义未公开核对，帧字节照截图原样未改；轮询结果只刷原始应答，不替车下结论。",
-  "size": 23494914
+  "version": "0.9.127",
+  "versionCode": 137,
+  "url": "https://aka.doubaocdn.com/s/gdDdztDCHt",
+  "mirror": "https://aka.doubaocdn.com/s/gdDdztDCHt",
+  "sha256": "f834db13e527484f86e7154a2b8c415cebebf67f11699509a3edc4462e0cad74",
+  "notes": "v0.9.127：修正上一版例程归属——极限位置学习是电子气门（Valvetronic）学习，目标单元 DME 0x12。快捷服务「电子气门极限位置学习」：31 01 F0 27 06 触发学习，31 03 F0 27 轮询结果码（自动再连查3次、间隔1秒，应答进流水）；说明对齐 ISTA 路径：服务功能→发动机→发动机电子→适配功能→电子气门极限位置学习。去掉上一版可改地址框。例程F027与参数06未在本车SGBD核对，帧字节照截图原样；轮询结果只刷原始应答，不替车下结论。",
+  "size": 23494867
 }
