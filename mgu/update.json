@@ -1,9 +1,9 @@
 {
-  "version": "0.9.125",
-  "versionCode": 135,
-  "url": "https://aka.doubaocdn.com/s/PCCRUpv4QN",
-  "mirror": "https://aka.doubaocdn.com/s/PCCRUpv4QN",
-  "sha256": "1068052bb4f68c976538930e6756083f79007c7fea42e093b24d7e08675c4aad",
-  "notes": "v0.9.125：①修故障码精确查表被跳过的bug——英文原文库没有描述的码，也先按码查官方中文表，不再直接显示「未收录」；②按实车ISTA+ 4.39.20（5'G38 530Li）补/对齐5条故障码：21A02D 燃烧控制：怠速不均匀；8029C7 SMFA，锁止保护：座椅向前纵向调整过程中不灵活或锁止；802BC7 SMBF，锁止保护：同上；8044D6 LIN总线系统上的车内灯光源：自动地址分配错误；D90C1C LIN主控单元FI-LIN：无通信；③空气悬架页两个等级DID（0xDC11/0xD8EC）都被私有拒绝码0x0C拒时，提示改为通常未装空气悬架。等级DID报文定义未改，需SGBD资料或实车跑通的抓包核对。",
-  "size": 23594185
+  "version": "0.9.126",
+  "versionCode": 136,
+  "url": "https://aka.doubaocdn.com/s/C19HViP7F2",
+  "mirror": "https://aka.doubaocdn.com/s/C19HViP7F2",
+  "sha256": "1ace9a21f1a49b9a707c24a452c0b86c759fa8fe9463102b1d82cdcb4620c75e",
+  "notes": "v0.9.126：快捷服务新增「车窗升降机极限位置学习（标准化）」按钮——31 01 F0 27 06 触发极限位置学习，31 03 F0 27 轮询结果码（自动再连查3次、间隔1秒，应答进流水反馈）；目标单元截图未标出，卡片带地址框可改（默认0x05车门模块CDM，无应答换0x3C副车门）。例程F027归属与参数06含义未公开核对，帧字节照截图原样未改；轮询结果只刷原始应答，不替车下结论。",
+  "size": 23494914
 }
