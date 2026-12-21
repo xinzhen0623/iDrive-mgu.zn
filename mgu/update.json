@@ -1,9 +1,9 @@
 {
-  "version": "0.9.130",
-  "versionCode": 140,
-  "url": "https://aka.doubaocdn.com/s/WqtYG9zgip",
-  "mirror": "https://aka.doubaocdn.com/s/WqtYG9zgip",
-  "sha256": "e5f424d7fbdd4c1a3a6339120fb0224c8d235ab0e82d73d64ce1599be915b154",
-  "notes": "v0.9.130：① 备份文件夹/日志改为「文件管理器」：顶栏返回+当前目录名+上/下箭头，过滤框，文件夹/文件图标行，根目录分 备份文件夹(cafd)/配置快照/诊断日志/工作目录；底部 复制路径/分享(目录自动打包zip)/删除(二次确认)/更多的(全选、取消、刷新、按名称或时间排序、复制目录路径)；长按勾选，点文本文件可选中预览。② 新增「控制单元」页（主界面 服务功能 卡）：照截图做成卡片——蓝色型号名(ACSM5/HU_MGU…)+中文描述+展开箭头；展开一排 故障码/编码数据/重置/信息 四图标 + CAFD 蓝点列表(CAFD-编号-版本-名称)；顶部分搜索框，底部 扫描/只看在线/收起全部/更多的；扫描读 22 F1 01(SVK) 与 22 F1 50(SGBD名)，结果缓存，离线单元压暗标未应答；故障码走 19 02 0C 只读+本地汉化，编码数据逐条 22 读 0x3000..0x3016 与 0x3100..0x311F 显示原始字节(0x3015 解 CAFD 号/版本)，重置先确认只发 11 01，信息列地址/SGBD/SVK 全记录。CAFD 名称只对内置对照表里有的编号显示，未收录的不猜；截图里那种逐项中文参数名需要 E-Sys PSdZData 的 CAFD 描述库，车机里没有，故只显示编号/版本和原始编码块。",
-  "size": 23581662
+  "version": "0.9.131",
+  "versionCode": 141,
+  "url": "https://aka.doubaocdn.com/s/P5oi34o2wQ",
+  "mirror": "https://aka.doubaocdn.com/s/P5oi34o2wQ",
+  "sha256": "106ba218c545398842e01197f18513610fe271e5f7631fb453d80a62dbf62ffd",
+  "notes": "v0.9.131：对照 BimmerUtility 功能清单补的几项——① 控制单元页底部栏改为 扫描/故障代码/SVT 信息/更多的；新增「SVT 信息」把扫描结果整理成总表（VIN、在线单元、型号/中文名/SGBD 索引/CAFD 列表/其它 SVK 记录），可复制或导出 files/work/svt/<VIN>/svt.xml（结构对应 E-Sys SVT，附 svt.txt），扫描时顺手读 22 F1 90 VIN。② 新增「备份对比（NCD Compare）」页（控制单元页 更多的 / 文件管理器 更多的 进入）：列出 CAFD 备份、控制台 NCD、手动读取 NCD，选 A/B 两份逐块对比——差异/仅A/仅B/相同块数，差异块标字节数、不同字节个数与位置并排显示 hex，可复制；纯本地只读。③ 编码数据读完可「保存 NCD」到 work/ncd/<型号>/<CAFD>_<时间>.json；文件管理器根目录新增 SVT、NCD 文件 两个入口。④ 未做且写明原因：FDL Editor 逐项参数名/Cheat Codes/FA·VO Editor/SVT Compare/Check FSC——依赖闭源 CAFD 映射库（PSdZData）或属写车操作，车机内没有映射表，不编不写。",
+  "size": 23606944
 }
