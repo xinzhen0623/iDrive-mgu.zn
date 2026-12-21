@@ -1,9 +1,9 @@
 {
-  "version": "0.9.131",
-  "versionCode": 141,
-  "url": "https://aka.doubaocdn.com/s/P5oi34o2wQ",
-  "mirror": "https://aka.doubaocdn.com/s/P5oi34o2wQ",
-  "sha256": "106ba218c545398842e01197f18513610fe271e5f7631fb453d80a62dbf62ffd",
-  "notes": "v0.9.131：对照 BimmerUtility 功能清单补的几项——① 控制单元页底部栏改为 扫描/故障代码/SVT 信息/更多的；新增「SVT 信息」把扫描结果整理成总表（VIN、在线单元、型号/中文名/SGBD 索引/CAFD 列表/其它 SVK 记录），可复制或导出 files/work/svt/<VIN>/svt.xml（结构对应 E-Sys SVT，附 svt.txt），扫描时顺手读 22 F1 90 VIN。② 新增「备份对比（NCD Compare）」页（控制单元页 更多的 / 文件管理器 更多的 进入）：列出 CAFD 备份、控制台 NCD、手动读取 NCD，选 A/B 两份逐块对比——差异/仅A/仅B/相同块数，差异块标字节数、不同字节个数与位置并排显示 hex，可复制；纯本地只读。③ 编码数据读完可「保存 NCD」到 work/ncd/<型号>/<CAFD>_<时间>.json；文件管理器根目录新增 SVT、NCD 文件 两个入口。④ 未做且写明原因：FDL Editor 逐项参数名/Cheat Codes/FA·VO Editor/SVT Compare/Check FSC——依赖闭源 CAFD 映射库（PSdZData）或属写车操作，车机内没有映射表，不编不写。",
-  "size": 23606944
+  "version": "0.9.132",
+  "versionCode": 142,
+  "url": "https://aka.doubaocdn.com/s/sD6WJUswtU",
+  "mirror": "https://aka.doubaocdn.com/s/sD6WJUswtU",
+  "sha256": "32f52fd84269fd7cc416d2edd598c88a512bd984edd3cd870ebe1583716822ea",
+  "notes": "v0.9.132：① 全部纯文本列表弹窗换成底部卡片选择面板（写入 CAFD 的「选择要恢复的备份」、地址/CAFD 文件菜单/VIN 分组/备份详情/选文件/车机扩展/HU 支持，数据流单元、服务恢复、快捷服务包、组件更新、小程序操作菜单）；超过 7 项带过滤框，超过 6 项面板内滚动。② 写入小程序审查修复：新增「在线更新」按钮（比源里与本机版本，单条或全部更新，SSH 已连则装到车机）；列表显示真实状态（可更新/已下载/内置→可更新）；安装结果按回读显示「已安装/已装但车机不显示」并写日志；下载先写 .part 校验后改名、内置释放移出主线程、「立即装」不再清空队列、日志节流、appId 不再从文件名倒推、源清单抓取加 jsDelivr/releases.atom 兜底、catalog 优先认 .mgu。③ 在线更新：新增 core/OnlineComponents.kt 读 components/components.json 按 sha256 同步；清单已填 19 个组件（6 个内置 .mgu + CarPlay 多点触控 6 + 仪表投屏 6 + 部署脚本 2）；CarPlay 安装前与内置小程序释放前自动同步覆盖层（10 分钟缓存）；组件更新页改 sha256 判定。CarPlay 多点触控的原版 carplay 字节数硬门槛不变，在线更新不绕过。",
+  "size": 23644484
 }
