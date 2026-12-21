@@ -1,5 +1,25 @@
 {
-  "_readme": "组件清单。component 数组里每一项对应一个可在线替换的数据型组件。path 用 assets 里的相对路径（如 apps/dtc_scanner@2.9.7-zh.cn.4.mgu）。url 必须是能直接下载到文件的直链；sha256 建议必填，不符则不落盘。version 只用于显示和比较新旧。",
-  "updated": "2026-12-13",
-  "components": []
+  "_readme": "MGU Phone 在线组件清单：ComponentUpdater / OnlineComponents 读取。path 与 APK assets 内路径一致；sha256 校验通过才覆盖到本机覆盖层。",
+  "updated": "2026-12-21",
+  "components": [
+    {"path": "deploy/mainapp-patch.js", "name": "部署 mainapp-patch.js", "version": "1.0.0", "url": "https://aka.doubaocdn.com/s/MkVFGgZkJS", "sha256": "cc85301ecc2aca04e9963ac34798193d1564d2db3005aa5fdb65acef89a7b357", "size": 2456},
+    {"path": "carplay/multitouch/runtime/manager.js", "name": "CarPlay 多点触控 runtime/manager.js", "version": "0.2.2", "url": "https://aka.doubaocdn.com/s/O73TL8xJQm", "sha256": "da44d7520129c1740b49edb9aa650061505ebd43ce89e50f298280df87d75e82", "size": 9261},
+    {"path": "carplay/multitouch/agent.js", "name": "CarPlay 多点触控 agent.js", "version": "0.2.2", "url": "https://aka.doubaocdn.com/s/H6MFIsWIGw", "sha256": "b5206a4da87b28347aa3743e45f288adfe66efc6a03176f28394fc09033551df", "size": 8974},
+    {"path": "carplay/cluster/install-on-unit.sh", "name": "仪表投屏 install-on-unit.sh", "version": "0.2.0", "url": "https://aka.doubaocdn.com/s/PBP0HGqYZ8", "sha256": "4aacf281c3287a76150cb2c009352b767ca1a52ed455fc4996177e9e20ec279c", "size": 4756},
+    {"path": "deploy/mgu-app-install.sh", "name": "部署 mgu-app-install.sh", "version": "1.0.0", "url": "https://aka.doubaocdn.com/s/ngpXLmxnpE", "sha256": "1b63fdcf628d617767f773eb0bb04af46c3f719ddb62f6c189272192b59e1cad", "size": 45817},
+    {"path": "carplay/multitouch/patch/patcher.js", "name": "CarPlay 多点触控 patcher.js", "version": "0.2.2", "url": "https://aka.doubaocdn.com/s/kwkxvSFg0M", "sha256": "be64b7e2efb7c2384373217107fa895ff8954dca95b2a3418eecb7ef43562ceb", "size": 4453},
+    {"path": "carplay/cluster/carplay-map-cluster.js", "name": "仪表投屏 carplay-map-cluster.js", "version": "0.2.0", "url": "https://aka.doubaocdn.com/s/Nhh55f7D5X", "sha256": "f4f92f5f2bd3b1127018a3189575847f6acf27c739cefc7b8304fd18daa47dcc", "size": 32635},
+    {"path": "carplay/multitouch/patch/patch.json", "name": "CarPlay 多点触控 patch.json", "version": "0.2.2", "url": "https://aka.doubaocdn.com/s/ZaWHAp3BTh", "sha256": "d77174bb1d82714465d5f3f532d7bfb42659d64b3340b2f7a17b73ff319cb735", "size": 4631},
+    {"path": "carplay/cluster/component.json", "name": "仪表投屏 component.json", "version": "0.2.0", "url": "https://aka.doubaocdn.com/s/1bVPj6mNuk", "sha256": "4dfd654cee6bb51ea64fc6ab58a4ce870b3c7334837ab08d5c4320d11187cae6", "size": 932},
+    {"path": "carplay/multitouch/read-voltage.js", "name": "CarPlay 多点触控 read-voltage.js", "version": "0.2.2", "url": "https://aka.doubaocdn.com/s/8cqCc4WPTV", "sha256": "6c81634f8c774599a5ca6b6e724a2c27ffd7aa5101b5ff62415a77fbe1fc45cb", "size": 1528},
+    {"path": "apps/waze_hud@0.3.0-zh.cn.4.mgu", "name": "Waze 仪表投屏 waze_hud", "version": "0.3.0-zh.cn.4", "url": "https://aka.doubaocdn.com/s/I5EGkDDzGX", "sha256": "c22436e7b1129a2bf3c4bfc0922569772bdb84479f24545963d2eb0a823d17cf", "size": 1068287},
+    {"path": "carplay/cluster/carplay-map.service", "name": "仪表投屏 carplay-map.service", "version": "0.2.0", "url": "https://aka.doubaocdn.com/s/rIXXU3L230", "sha256": "9057c0940fc45c05d3b37d759dddad1c1e067a3d002029dcb327f983a92688cd", "size": 1292},
+    {"path": "apps/vehicle_health@0.1.9-zh.cn.4.mgu", "name": "车辆健康中心 vehicle_health", "version": "0.1.9-zh.cn.4", "url": "https://aka.doubaocdn.com/s/98ITlrZO49", "sha256": "bc02a4d09da27bc9917d783fb5fadca5401c32f184b8b677113bcbd8b3f459ad", "size": 1071312},
+    {"path": "carplay/multitouch/runtime/60-mgu-carplay-multitouch.conf", "name": "CarPlay 多点触控 runtime 服务配置", "version": "0.2.2", "url": "https://aka.doubaocdn.com/s/5eskVVngXG", "sha256": "7a593a65778ebf1701a8defc0e2d53e0c70c5cfa89acd4c0ba82599e72e7b260", "size": 1081},
+    {"path": "apps/live_data@1.0.12-zh.cn.4.mgu", "name": "实时数据 live_data", "version": "1.0.12-zh.cn.4", "url": "https://aka.doubaocdn.com/s/GVfX4WUVUb", "sha256": "5f05663f5a126fdb0a34d48462eaf6f9235840d7013b4a00f46a000febdeb8e0", "size": 1153857},
+    {"path": "apps/warmup@1.8.1-zh.cn.4.mgu", "name": "暖机助手 warmup", "version": "1.8.1-zh.cn.4", "url": "https://aka.doubaocdn.com/s/UVaihoZVrr", "sha256": "8056c9c85aa5626bc5756af1b8e1c97f2a5cb334a7577ba8d7ae7b5bc96c9374", "size": 1075333},
+    {"path": "apps/service@1.6.1-zh.cn.4.mgu", "name": "保养信息 service", "version": "1.6.1-zh.cn.4", "url": "https://aka.doubaocdn.com/s/BrBOObEkAI", "sha256": "4b86a38e30e8c0bc4eea7158245c06aeffdfe3b247fa3ac3bcfe7925ca876863", "size": 1080540},
+    {"path": "carplay/cluster/carplay_map_toggle.src.tgz", "name": "仪表投屏 carplay_map_toggle 源码包", "version": "0.2.0", "url": "https://aka.doubaocdn.com/s/Sq0ItlScAV", "sha256": "b6f8487b6f8d790dbd8c326ac54b40b27c8a749757790b30900f05243438cb09", "size": 13595},
+    {"path": "apps/dtc_scanner@2.9.7-zh.cn.4.mgu", "name": "故障检测 dtc_scanner", "version": "2.9.7-zh.cn.4", "url": "https://aka.doubaocdn.com/s/Hv0ya89eXr", "sha256": "10f8f452be08b0bcdd7c864c62c68bc0914d1cbc279fda2ba8c08d00239b8e34", "size": 4505711}
+  ]
 }
