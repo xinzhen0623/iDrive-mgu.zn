@@ -1,9 +1,9 @@
 {
-  "version": "0.9.132",
-  "versionCode": 142,
-  "url": "https://aka.doubaocdn.com/s/sD6WJUswtU",
-  "mirror": "https://aka.doubaocdn.com/s/sD6WJUswtU",
-  "sha256": "32f52fd84269fd7cc416d2edd598c88a512bd984edd3cd870ebe1583716822ea",
-  "notes": "v0.9.132：① 全部纯文本列表弹窗换成底部卡片选择面板（写入 CAFD 的「选择要恢复的备份」、地址/CAFD 文件菜单/VIN 分组/备份详情/选文件/车机扩展/HU 支持，数据流单元、服务恢复、快捷服务包、组件更新、小程序操作菜单）；超过 7 项带过滤框，超过 6 项面板内滚动。② 写入小程序审查修复：新增「在线更新」按钮（比源里与本机版本，单条或全部更新，SSH 已连则装到车机）；列表显示真实状态（可更新/已下载/内置→可更新）；安装结果按回读显示「已安装/已装但车机不显示」并写日志；下载先写 .part 校验后改名、内置释放移出主线程、「立即装」不再清空队列、日志节流、appId 不再从文件名倒推、源清单抓取加 jsDelivr/releases.atom 兜底、catalog 优先认 .mgu。③ 在线更新：新增 core/OnlineComponents.kt 读 components/components.json 按 sha256 同步；清单已填 19 个组件（6 个内置 .mgu + CarPlay 多点触控 6 + 仪表投屏 6 + 部署脚本 2）；CarPlay 安装前与内置小程序释放前自动同步覆盖层（10 分钟缓存）；组件更新页改 sha256 判定。CarPlay 多点触控的原版 carplay 字节数硬门槛不变，在线更新不绕过。",
-  "size": 23644484
+  "version": "0.9.133",
+  "versionCode": 143,
+  "url": "https://aka.doubaocdn.com/s/k8YGZaowr2",
+  "mirror": "https://aka.doubaocdn.com/s/k8YGZaowr2",
+  "sha256": "ee4057899b3c89e58dce33f9251473d215267e71890fc7be5b552b3b8b1fdd49",
+  "notes": "v0.9.133：① 修「写入 CAFD 读不到当前 VIN 拒绝写入」：写前 VIN 校验不再只问 0x63 HU_MGU，按 目标单元→网关0xDF→BDC0x40→DME0x12→0x10 逐个问 22 F1 90（每目标两次），日志写明哪个目标应答；都不答再退到本次会话已读到的 VIN / SSH 车机文件；与备份 VIN 不一致仍拒绝。② 组件更新页重排：按 内置小程序 / CarPlay多点触控 / CarPlay仪表投屏 / 部署脚本 / 其它 分组折叠，卡片头显示项数·已换包·可更新；去掉 SOURCE_REF.md 等说明文档项和每行「内置：—」噪音；检查在线清单只列可更新项，顶部给全部更新。③ 所有页面统一白底浅色：mgu_page 改 #FFFFFF，原深色仪表/小程序/数据流/快捷服务/更新页的 dash_* 令牌与 bg_dark_*、bg_btn_dash_* drawable 全部换成白底浅色方案。④ 应用图标换成宝马风圆形车标（mipmap 各密度 + 自适应图标，manifest icon/roundIcon）。",
+  "size": 23861758
 }
