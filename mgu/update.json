@@ -1,9 +1,9 @@
 {
-  "version": "0.9.134",
-  "versionCode": 144,
-  "url": "https://aka.doubaocdn.com/s/P3HVNhRdUB",
-  "mirror": "https://aka.doubaocdn.com/s/P3HVNhRdUB",
-  "sha256": "2ce5243cbfb51fcc31e00b1b74a9baf22fb4e86b2662b002de0cbe7d0695e802",
-  "notes": "v0.9.134：① 故障检测新增按单元单独清码：顶部「按单元清码…」选一个控制单元只清它并只复读它；展开行在 0 条/在线未报码时也给清码按钮；控制单元页故障码卡片加「清除本单元」。② 新增设码功能：控制单元→编码数据进入新页，编码块卡片 + 逐字节/逐位编辑 + 按 CAFD 规则（Start/End/Mask/功能值）设码 + 差异对照 + 保存 NCD 草案 / 还原 / 写入车机（完整 VIN 门禁与 31 01 0F01 校验，改字节后签名不配套会如实报失败）。③ 控制单元页显示重做：编码数据改独立卡片页，信息改基本信息卡 + CAFD 卡 + SVK 表，故障码改逐条卡片，CAFD 详情改卡片。",
-  "size": 24793122
+  "version": "0.9.135",
+  "versionCode": 145,
+  "url": "https://aka.doubaocdn.com/s/77UzfWRGPt",
+  "mirror": "https://aka.doubaocdn.com/s/77UzfWRGPt",
+  "sha256": "e7ea64b05946d9ef5f48e8a83fd4531c8c60fbbc05a4b8a5178cf7b6df47afc1",
+  "notes": "v0.9.135：① 电脑版 idrive7 小程序 24 个全量汉化（版本号 -zh.cn.4，原英文保留 .en-bak）。② 小程序源码里的 UDS 命令已优化进手机端：UDS 控制台新增 5 个预设分组共 47 条（车辆下电 / DME 气门·翻板 / DSC 测功机 / 灯光 BDC / 变速箱 8HP），新增 6F、63 应答解释与 651E/64FD/DBE1/2531/DA2E 中文解码；快捷服务新增 8 条带门控例程（车辆下电逐条校验 P 挡·手刹·熄火·静止·车身状态，不满足即停不发 31 01 10 31；DSC 测功机 2WD；调节型/普通型排气翻板 开·关·交还）。全部来自小程序源码、未本车实测。",
+  "size": 23916735
 }
