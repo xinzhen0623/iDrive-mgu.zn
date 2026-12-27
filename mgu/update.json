@@ -1,9 +1,9 @@
 {
-  "version": "0.9.136",
-  "versionCode": 146,
-  "url": "https://aka.doubaocdn.com/s/CHVIaEiURl",
-  "mirror": "https://aka.doubaocdn.com/s/CHVIaEiURl",
-  "sha256": "7b35d94407bc5ef7ba83b8a8e6f45ba74dcfa48483ab71ead073b42d7e795f84",
-  "notes": "v0.9.136：适配器设置页新增「ICOM 占用解除（Reserved）」卡片：查占用状态（UDP 427 SLP 读 OWNER，空=Free、非空=Reserved，并测 5302 管理口）、解除占用（POST http://<盒子IP>:5302/nVm 发 nvmReleaseDevice，照 EdiabasLib 的 IcomAllocateDevice，成功后复查 OWNER 并记诊断日志）。占用状态记在 ICOM 盒子里不在车上：只插 ENET 线连车机网关不经过盒子解除不了；手机要能访问到盒子 5302 管理口（连盒子网口/Wi-Fi 或同网段）。",
-  "size": 23932072
+  "version": "0.9.137",
+  "versionCode": 147,
+  "url": "https://aka.doubaocdn.com/s/qLfA6r7OV9",
+  "mirror": "https://aka.doubaocdn.com/s/qLfA6r7OV9",
+  "sha256": "962a318a1a35785f70caa1ab1f4c464f7f1fc86423ab86091ac4904b2296d92e",
+  "notes": "v0.9.137：ICOM 占用解除补上 ISTA/IVM 的 SOAP 通道。解除占用改为三步：① nvmReleaseDevice(EXPERT)；② 复查 SLP，若 OWNER 仍非空且 DevId 可读，按 ISTA 抓包同款报文走 5302 的 IVM SOAP：reserveDevice(deviceId, owner=当前OWNER, hostLock=0) 拿 handle → releaseDevice(deviceId, handle)；③ 再查 SLP 复查 OWNER，逐步显示并写诊断日志「ICOM占用」。「查占用状态」多显示 DevId 与原始 SLP 属性。SOAP 报文来自 EdiabasLib 的 ISTA 抓包，未实机验证。",
+  "size": 23939337
 }
