@@ -1,9 +1,9 @@
 {
-  "version": "0.9.137",
-  "versionCode": 147,
-  "url": "https://aka.doubaocdn.com/s/qLfA6r7OV9",
-  "mirror": "https://aka.doubaocdn.com/s/qLfA6r7OV9",
-  "sha256": "962a318a1a35785f70caa1ab1f4c464f7f1fc86423ab86091ac4904b2296d92e",
-  "notes": "v0.9.137：ICOM 占用解除补上 ISTA/IVM 的 SOAP 通道。解除占用改为三步：① nvmReleaseDevice(EXPERT)；② 复查 SLP，若 OWNER 仍非空且 DevId 可读，按 ISTA 抓包同款报文走 5302 的 IVM SOAP：reserveDevice(deviceId, owner=当前OWNER, hostLock=0) 拿 handle → releaseDevice(deviceId, handle)；③ 再查 SLP 复查 OWNER，逐步显示并写诊断日志「ICOM占用」。「查占用状态」多显示 DevId 与原始 SLP 属性。SOAP 报文来自 EdiabasLib 的 ISTA 抓包，未实机验证。",
-  "size": 23939337
+  "version": "0.9.138",
+  "versionCode": 148,
+  "url": "https://aka.doubaocdn.com/s/MswbLZsozO",
+  "mirror": "https://aka.doubaocdn.com/s/MswbLZsozO",
+  "sha256": "f60e3aeba581ae7f21db2766e7a4284fd8f16be1666b55a6ee10effb747c836e",
+  "notes": "v0.9.138：① 保养信息/复位：到期年份改按 6 位解码（b8&0x3F，修 HU/AU 显示 2004/11 实际车机 2036/11），剩余量为负改显示「已超过 … km」并标红，复位/恢复应答必须为 6E 10 01 才算成功，回读显示每项到期年月，1002 仍在可复位表或 1001 未回读时结论标 ⚠。② 快捷服务：顶部常驻结果+流水面板默认收起到一行，点「流水 ▾」或一有执行自动展开；例程卡片长说明默认两行、点「展开说明」看全文。",
+  "size": 23942963
 }
